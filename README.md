@@ -23,7 +23,8 @@ Status: 1.0.0, not yet tested in Gemini.
 
 ## Install in Claude
 
-Copy this folder into `~/.claude/skills/` (Claude Code), or upload the same zip as a skill in Claude.ai.
+Unzip the download and copy the `buu-lecturer-skills-main` folder into `~/.claude/skills/` (Claude Code),
+or upload the same zip as a skill in Claude.ai. Not yet tested in Claude.
 
 ## What is in the repo
 
