@@ -1,4 +1,4 @@
-# A roster Sheet from the reg student list (task guide of buu-lecturer-skill)
+# A roster Sheet from the reg student list (task guide of BUU Lecturer Skills)
 
 reg.buu.ac.th has no API and this task does not sign in to it. The lecturer
 opens the student list in reg and copies or saves it; this task turns it

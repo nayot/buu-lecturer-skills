@@ -1,12 +1,12 @@
 ---
-name: buu-lecturer-skill
+name: buu-lecturer-skills-main
 description: Helps Burapha University (BUU) lecturers with three term jobs, as text to paste and files to import. (1) Draft a complete มคอ.3 (TQF 3) for tqf.buu.ac.th, tab by tab, with hour, percentage and CLO-PLO checks. (2) Build a term teaching calendar (.ics or Google Calendar CSV) from the reg.buu.ac.th academic calendar and the timetable, skipping holidays and the midterm week, with exam, exam-paper and grade deadlines. (3) Turn the student list copied from reg into a Google Sheets roster with attendance and score columns. Use for "ทำ มคอ.3", "เขียน CLO", "ทำปฏิทินสอน", "บล็อกปฏิทินเทอมนี้", "ทำชีตรายชื่อนิสิต", "TQF 3", "term calendar", "class roster". Never submits, sends, shares or creates anything without the lecturer's confirmation.
 license: MIT
 metadata:
   version: "1.0.0"
 ---
 
-# buu-lecturer-skill: มคอ.3, term calendar and roster for BUU lecturers
+# BUU Lecturer Skills: มคอ.3, term calendar and roster
 
 One skill, three tasks. Work out which task the lecturer wants, read that
 task's guide first, then follow it exactly. Read only the files of the task
@@ -42,3 +42,5 @@ then read the next task's guide before starting it.
 `assets/gemini-agent/` holds the same three tasks as separate paste-in
 instructions, for Gemini accounts without the Skills menu (see
 `gemini-setup.th.md`). They are not needed when this skill is uploaded.
+`README.md`, `CLAUDE.md` and `LICENSE` are for the GitHub page and its
+maintainers; ignore them.
