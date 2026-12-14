@@ -1,7 +1,9 @@
 ---
 name: buu-roster
 description: Turn the student list (รายชื่อนิสิต) a Burapha University lecturer copies or saves from reg.buu.ac.th into a Google Sheets roster per course and group, with student ID, title, name, programme, group, W status, email, attendance and score columns and their formulas. Gives a CSV block to paste and split into columns, plus a count check against reg. Use when the lecturer says "ทำรายชื่อนิสิต", "สร้างชีตรายชื่อ", "roster", "ใบเช็คชื่อ", "ตารางคะแนนนิสิต", "นำรายชื่อจาก reg ไปทำ Google Sheet", "make a class list from reg". Works without plugins, scripts or browser control (Gemini Gems and agents, Claude apps). The roster layout is shared with buu-attendance. Never fetches reg itself and never shares the Sheet.
-version: 1.0.0
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # buu-roster: a roster Sheet from the reg student list

@@ -1,7 +1,9 @@
 ---
 name: buu-term-calendar
-description: Build a Burapha University lecturer's term calendar from the BUU academic calendar (ปฏิทินการศึกษา on reg.buu.ac.th) and their teaching timetable, as an .ics file or a Google Calendar CSV to import into a separate calendar. Weekly class blocks skip holidays and the midterm week and stop before finals; all-day items for term start and end, midterm and final exam periods, each course's exams, exam-paper due dates (default 7 days before the exam), last day of grade submission and the มคอ.5 deadline. Shows every class date in a check table. Use when the lecturer says "ทำปฏิทินสอน", "ลงตารางสอนใน Google Calendar", "บล็อกปฏิทินเทอมนี้", "ปฏิทินการศึกษา", "วันส่งข้อสอบ", "วันส่งเกรด", "term calendar", "block my teaching calendar". Works without plugins, scripts or browser control (Gemini Gems and agents, Claude apps). Never creates events without the lecturer's confirmation.
-version: 1.0.0
+description: Build a Burapha University lecturer's term calendar from the BUU academic calendar (ปฏิทินการศึกษา on reg.buu.ac.th) and their teaching timetable, as an .ics file or a Google Calendar CSV to import into a separate calendar. Weekly class blocks skip holidays and the midterm week and stop before finals; all-day items for term start and end, midterm and final exam periods, each course's exams, exam-paper due dates (default 7 days before the exam), last day of grade submission and the มคอ.5 deadline. Use when the lecturer says "ทำปฏิทินสอน", "ลงตารางสอนใน Google Calendar", "บล็อกปฏิทินเทอมนี้", "วันส่งข้อสอบ", "term calendar", "block my teaching calendar". Works without plugins, scripts or browser control (Gemini Gems and agents, Claude apps). Never creates events without the lecturer's confirmation.
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # buu-term-calendar: a term calendar from reg and the timetable

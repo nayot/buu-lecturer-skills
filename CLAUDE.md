@@ -4,8 +4,12 @@ Public repo of Agent Skills for BUU lecturers. Owner: Nayot. Created 14.12.2026 
 
 - **Public:** never commit personal data, student data, names of students, phone or ID numbers, keys, tokens,
   internal URLs that need a BUU login token, or confidential BUU documents. Use made-up examples.
-- One folder per skill under `skills/<skill-name>/` with `SKILL.md` (front matter: `name`, `description`,
-  `version`). The `name` matches the folder, lowercase with hyphens.
+- One folder per skill under `skills/<skill-name>/` with `SKILL.md` (front matter: `name`, `description`
+  (at most 1,024 bytes; Thai letters take 3), `license`, `metadata.version`). The `name` matches the folder,
+  lowercase with hyphens. This matches Gemini Enterprise's Skills upload rules.
+- After any change under `skills/`, run `python3 tools/build_zips.py` and commit `dist/`. It builds one zip per
+  skill (`<name>/SKILL.md` inside, tests left out) for Gemini's Upload skill and checks the front matter.
+  The repo's own Code > Download ZIP does not work in Gemini (several SKILL.md files in one zip).
 - Keep each skill self-contained: no paths to Nayot's machines, other repos or plugins.
 - Every skill keeps the lecturer in the loop: it drafts, the lecturer checks; it never submits, sends or signs.
 - Add a row to the Skills table in `README.md` for each new skill.

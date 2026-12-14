@@ -1,7 +1,9 @@
 ---
 name: buu-attendance
 description: Fill a Burapha University lecturer's roster Sheet (made with buu-roster) from the class attendance app at eng-ai.buu.ac.th/attendance. Reads the app's report email (รายงานการเข้าเรียน / Attendance report) or its CSV download, matches students by email to student IDs, and gives one date column to paste, with lists of absent students, partial check-ins and unknown emails. An optional Google Apps Script bound to the roster Sheet does the same every hour from Gmail. Use when the lecturer says "เช็คชื่อ", "บันทึกการเข้าเรียน", "เติมการเข้าเรียนลงชีต", "นำผลเช็คชื่อเข้าชีตรายชื่อ", "attendance to roster", "fill attendance". Works without plugins or browser control (Gemini Gems and agents, Claude apps). Never adds or removes students and never sends mail.
-version: 1.0.0
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # buu-attendance: attendance app to roster Sheet

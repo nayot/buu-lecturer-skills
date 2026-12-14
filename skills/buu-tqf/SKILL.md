@@ -1,7 +1,9 @@
 ---
 name: buu-tqf
 description: Draft a complete มคอ.3 (TQF 3, รายละเอียดของรายวิชา / course specification) for Burapha University's TQF system (tqf.buu.ac.th) as copy-paste blocks, one per tab (หมวดที่ 1, 2, 3.1, 3.2, 4.1, 4.2, 5, 6), from the lecturer's course description, outline, PLO mapping and earlier มคอ.3. Checks hours, percentages, CLO-PLO coverage and characters the system cannot store, and asks the lecturer to confirm CLOs before the week table. Use when the lecturer says "ทำ มคอ.3", "ร่าง มคอ.3", "เขียน มคอ.3", "กรอก มคอ.3", "เขียน CLO", "ปรับปรุง มคอ.3 จากภาคที่แล้ว", "draft a TQF 3", "course specification for TQF BUU", "write CLOs for my course". Works without plugins, scripts or browser control (Gemini Gems and agents, Claude apps). Never submits: the lecturer pastes each block and presses ส่ง มคอ.3 themselves.
-version: 1.0.0
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # buu-tqf: draft a มคอ.3 for tqf.buu.ac.th
