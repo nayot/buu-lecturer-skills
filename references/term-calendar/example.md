@@ -5,7 +5,7 @@
 
 ## ข้อมูลจากอาจารย์
 
-```
+```text
 1. ภาคเรียน/ปีการศึกษา: 2/2569
 2. ชุดปฏิทินใน reg: 10200 ปริญญาตรี ปกติ ปี 2
 3. ตารางปฏิทินการศึกษาจาก reg: (วางแล้ว)
@@ -77,7 +77,7 @@
 
 คัดลอกทั้งกล่อง วางใน Notepad หรือ TextEdit (ข้อความธรรมดา) บันทึกชื่อ `term.ics` แบบ UTF-8 (Notepad: ชนิดไฟล์ "ไฟล์ทั้งหมด")
 
-```
+```text
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//buu-lecturer-skills//buu-term-calendar//TH
@@ -200,7 +200,7 @@ END:VCALENDAR
 
 1 แถวต่อ 1 คาบ (CSV ไม่มีการทำซ้ำรายสัปดาห์) บันทึกชื่อ `term.csv` แบบ UTF-8 แล้วนำเข้าแบบเดียวกับ .ics
 
-```
+```text
 Subject,Start Date,Start Time,End Date,End Time,All Day Event,Description,Location
 สอน 99999901 กลุ่ม 1 (ครั้งที่ 1),11/26/2026,1:00 PM,11/26/2026,4:00 PM,False,,ห้องตัวอย่าง
 สอน 99999901 กลุ่ม 1 (ครั้งที่ 2),12/03/2026,1:00 PM,12/03/2026,4:00 PM,False,,ห้องตัวอย่าง

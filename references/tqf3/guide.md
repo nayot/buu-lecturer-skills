@@ -136,20 +136,24 @@ Give the blocks per tab, in the order the lecturer enters them:
 
 Format rules:
 
-- A heading per tab, then **one fenced code block per form field**, plain text
-  only: no markdown, bold or bullets made of special symbols inside. Use "- "
-  for list lines.
-- Short values (hours, CLO numbers, % , grade) go as plain text after the
-  field label, e.g. `จำนวนชั่วโมง: 3`.
-- 3.1: one small group per week: the week number, the hours, the CLO numbers to
-  pick, a block for the topic and a block for the activity.
+- The copy-block rule in SKILL.md: a heading per tab, the field label, then
+  **one `text` block per form field**, short values too (ลำดับ, hours, %,
+  grade, score range). Plain text inside; "- " for list lines.
+- Things picked, not typed (the domain, หลัก/รอง, the CLOs in 3.1, the
+  objective in 4.1, the date) go on a plain line above the blocks, e.g.
+  `CLO 1 ใต้ ด้านที่ 2 ความรู้ (เลือก: หลัก)`.
+- 3.1: per week a line `สัปดาห์ที่ N (CLO ที่เลือก: 1, 2)`, then blocks for
+  จำนวนชั่วโมง, the topic and the activity.
+- 4.2: per row a block for the component (or grade) and one for its % (or
+  score range).
 
 End with the entry notes:
 
 - the CLO numbers picked in 3.1 and 4.1 are the ones the system shows as "N.";
 - press **บันทึก** on every tab and look for the green message
   (เพิ่มข้อมูลเรียบร้อยแล้ว or แก้ไขข้อมูลเรียบร้อยแล้ว);
-- 3.2 needs the lesson plan file attached (แนบแผนการสอน);
+- 3.2 needs the lesson plan file attached (แนบแผนการสอน): offer to make it
+  as a PDF from the 3.1 weeks (`references/documents/guide.md`);
 - in 4.1 the % is a hidden field: type it only if the row offers a % box;
 - open **ดูรายละเอียด มคอ.3** and search the page for "?": each one is a dropped
   character to fix;

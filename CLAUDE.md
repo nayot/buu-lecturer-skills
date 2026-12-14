@@ -20,6 +20,17 @@ Public repo of an Agent Skill for BUU lecturers. Owner: Nayot. Created 14.12.202
 
 ## Handover
 
+- 14.12.2026: 1.2.0 on branch `desk/2026-12-14-branding` (OpenBot Code Desk), at Nayot's request: (1) every value to
+  paste goes in its own ```` ```text ```` block, short values too (rule in SKILL.md "Copy-ready text blocks"; the
+  tqf3–6 guides, the two TQF Gem files and all examples follow it; picks such as หลัก/รอง stay a plain line);
+  (2) `assets/logos/`: BUU emblem (from the BUU brand kit, 310 x 320), BUU|ENG modern (1200 px) and BUU|BBS modern
+  (262 x 74, the only copy found, low resolution); BUU trademarks, excluded from MIT in LICENSE and README;
+  (3) `references/documents/guide.md` + `assets/pdf-theme/` for PDFs such as เอกสารแผนการสอน in the "BUU Bar" grey-gold
+  theme with the emblem. No written "BUU Bar" spec was found; it follows the grey + gold colour bars of Nayot's own
+  documents (Teaching Desk's buueng-theme, the 15 Dec workshop programme): grey bar with a gold line on the top and
+  bottom edges, emblem title block, gold rules, light grey table heads, Sarabun. The .tex compiles with xelatex (2 pages,
+  fonts embedded); the .html prints in headless Chromium. The description grew to 1,006 bytes (limit 1,024): shorten
+  the calendar clause again before adding words. Not tested in Gemini. Not merged.
 - 14.12.2026: 1.1.1 on branch `desk/2026-12-14-tqf3-fields` (OpenBot Code Desk), at Nayot's question whether the
   skill has every มคอ.3 field. The live edit form could not be opened (the term's มคอ.3 were already sent, and a sent
   one opens as a read-only rendered view), so the form map's labels now come from that view, tagged [view] next to the 1 November

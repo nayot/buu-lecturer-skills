@@ -80,8 +80,8 @@ In order: หมวดที่ 1 (items 2, 3, 4, 6, 7, 8), หมวดที�
 
 ### Stage 5: paste blocks
 
-One heading per หมวด, the item label, then **one fenced code block per item**,
-plain text. Tables (แผนงาน, ระดับขั้น/ช่วงคะแนน) row by row, one block per column.
+One heading per หมวด, the item label, then **one `text` block per item**,
+plain text, short values too (the copy-block rule in SKILL.md). Tables (แผนงาน, ระดับขั้น/ช่วงคะแนน) row by row, one block per column.
 End with: save every หมวด; attach the แผนงาน file in หมวดที่ 3 item 5; read the
 preview and search it for "?"; **the lecturer presses ยืนยันส่ง มคอ.4
 themselves**.

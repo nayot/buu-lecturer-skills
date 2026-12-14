@@ -1,0 +1,101 @@
+% เอกสารแผนการสอน in the BUU Bar theme (grey and gold, BUU emblem). XeLaTeX, compile twice.
+% Everything below is a MADE-UP example (the course in references/tqf3/example-course.md).
+% Replace the values; keep the layout. Do not add student data.
+\documentclass[11pt]{article}
+\input{buu-bar-theme.tex}
+\buusetup{แผนการสอน 99999901 วงจรไฟฟ้า 1 ภาคเรียนที่ 2/2569}
+
+% one week: number, topic, hours, activities and media, CLOs
+\newcommand{\week}[5]{#1 & #2 & #3 & #4 & #5 \\ \hline}
+
+\begin{document}
+
+\buutitle{เอกสารแผนการสอน}
+  {99999901 วงจรไฟฟ้า 1 (Electric Circuits I)}
+  {ภาควิชาวิศวกรรมตัวอย่าง คณะวิศวกรรมศาสตร์ มหาวิทยาลัยบูรพา}
+
+\buusection{ข้อมูลรายวิชา}
+\begin{tabular}{>{\bfseries}p{40mm} >{\raggedright\arraybackslash}p{\dimexpr\linewidth-40mm-4\tabcolsep-2pt\relax}}
+\hline
+รหัสและชื่อรายวิชา & 99999901 วงจรไฟฟ้า 1 (Electric Circuits I) \\ \hline
+จำนวนหน่วยกิต & 3(3-0-6) \\ \hline
+ภาคเรียน & ภาคเรียนที่ 2/2569 ชั้นปีที่ 2 \\ \hline
+กลุ่มและเวลาเรียน & กลุ่ม 01 วันจันทร์ 09:00–11:50 น. \\ \hline
+อาจารย์ผู้สอน & ผู้ช่วยศาสตราจารย์ ดร.สมมติ ใจดี \\ \hline
+สถานที่เรียน & คณะวิศวกรรมศาสตร์ มหาวิทยาลัยบูรพา \\ \hline
+\end{tabular}
+
+\buusection{ผลลัพธ์การเรียนรู้ของรายวิชา (CLO)}
+\begin{enumerate}[label=CLO \arabic*,align=left,leftmargin=17mm,labelwidth=13mm,labelsep=4mm]
+\item อธิบายกฎของโอห์ม กฎของเคอร์ชอฟฟ์ และคุณสมบัติขององค์ประกอบวงจรไฟฟ้าพื้นฐานได้ถูกต้อง
+\item วิเคราะห์วงจรไฟฟ้ากระแสตรงด้วยวิธีโนด วิธีเมช และทฤษฎีของเทวินินและนอร์ตันได้
+\item วิเคราะห์วงจรไฟฟ้ากระแสสลับในสถานะคงตัวด้วยเฟเซอร์ และคำนวณกำลังไฟฟ้าได้
+\item ส่งงานที่ได้รับมอบหมายตรงเวลาและปฏิบัติตามข้อตกลงในชั้นเรียน
+\item ทำงานกลุ่มแก้โจทย์วงจรไฟฟ้าร่วมกับผู้อื่นและนำเสนอผลงานได้
+\end{enumerate}
+
+\buusection{แผนการสอนรายสัปดาห์}
+\small
+\begin{longtable}{>{\centering\arraybackslash}p{11mm} >{\raggedright\arraybackslash}p{60mm} >{\centering\arraybackslash}p{11mm} >{\raggedright\arraybackslash}p{53mm} >{\centering\arraybackslash}p{13mm}}
+\hline
+\buuhead \textbf{สัปดาห์} & \textbf{หัวข้อ/รายละเอียด} & \textbf{ชั่วโมง} & \textbf{กิจกรรมการเรียนการสอน/สื่อ} & \textbf{CLO} \\ \hline
+\endfirsthead
+\hline
+\buuhead \textbf{สัปดาห์} & \textbf{หัวข้อ/รายละเอียด} & \textbf{ชั่วโมง} & \textbf{กิจกรรมการเรียนการสอน/สื่อ} & \textbf{CLO} \\ \hline
+\endhead
+\week{1}{บทนำ ปริมาณทางไฟฟ้าและหน่วย แรงดัน กระแส กำลังและพลังงาน}{3}{บรรยาย, ชี้แจงแผนการสอนและเกณฑ์การวัดผล, คำถามในชั้นเรียน}{1}
+\week{2}{องค์ประกอบวงจร ตัวต้านทาน และกฎของโอห์ม}{3}{บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน}{1}
+\week{3}{กฎของเคอร์ชอฟฟ์ วงจรอนุกรมและขนาน วงจรแบ่งแรงดันและแบ่งกระแส}{3}{บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน, งานที่มอบหมาย 1}{1, 2}
+\week{4}{การวิเคราะห์วงจรด้วยวิธีโนด}{3}{บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน}{2}
+\week{5}{การวิเคราะห์วงจรด้วยวิธีเมช}{3}{บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน, งานที่มอบหมาย 2}{2}
+\week{6}{ทฤษฎีการทับซ้อนและการแปลงแหล่งจ่าย}{3}{บรรยาย, งานกลุ่มแก้โจทย์วงจร}{2, 5}
+\week{7}{ทฤษฎีของเทวินินและนอร์ตัน และการถ่ายโอนกำลังสูงสุด}{3}{บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน, งานที่มอบหมาย 3}{2}
+\week{8}{สอบกลางภาค (เนื้อหาสัปดาห์ที่ 1–7)}{0}{สอบข้อเขียน}{1, 2}
+\week{9}{ตัวเก็บประจุและตัวเหนี่ยวนำ}{3}{บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน}{1}
+\week{10}{วงจรอันดับหนึ่ง RC และ RL}{3}{บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน, งานที่มอบหมาย 4}{1, 2}
+\week{11}{สัญญาณรูปไซน์ จำนวนเชิงซ้อน และเฟเซอร์}{3}{บรรยาย, ทบทวนจำนวนเชิงซ้อน, แบบฝึกหัดในชั้นเรียน}{1, 3}
+\week{12}{อิมพีแดนซ์และแอดมิตแตนซ์}{3}{บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน}{3}
+\week{13}{การวิเคราะห์วงจรไฟฟ้ากระแสสลับด้วยวิธีโนดและวิธีเมช}{3}{บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน, งานที่มอบหมาย 5}{3}
+\week{14}{กำลังไฟฟ้ากระแสสลับ ค่า RMS และตัวประกอบกำลัง}{3}{บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน}{3}
+\week{15}{การปรับปรุงตัวประกอบกำลัง}{3}{บรรยาย, งานกลุ่มกรณีศึกษาการปรับปรุงตัวประกอบกำลัง}{3, 5}
+\week{16}{นำเสนองานกลุ่มและทบทวนเนื้อหา}{3}{นิสิตนำเสนองานกลุ่ม, อภิปรายและสรุป}{3, 4, 5}
+\week{17}{สอบปลายภาค (เนื้อหาสัปดาห์ที่ 9–16)}{0}{สอบข้อเขียน}{1, 3}
+\buuhead & \textbf{รวม} & \textbf{45} & & \\ \hline
+\end{longtable}
+\normalsize
+
+\buusection{การวัดและประเมินผล}
+\begin{minipage}[t]{0.56\linewidth}\vspace{0pt}
+\begin{tabular}[t]{>{\raggedright\arraybackslash}p{58mm} >{\centering\arraybackslash}p{22mm}}
+\hline
+\buuhead \textbf{องค์ประกอบคะแนน} & \textbf{สัดส่วน (\%)} \\ \hline
+งานที่มอบหมาย & 15 \\ \hline
+งานกลุ่มและการนำเสนอ & 10 \\ \hline
+การเข้าเรียนและความรับผิดชอบ & 5 \\ \hline
+สอบกลางภาค (สัปดาห์ที่ 8) & 30 \\ \hline
+สอบปลายภาค (สัปดาห์ที่ 17) & 40 \\ \hline
+\buuhead \textbf{รวม} & \textbf{100} \\ \hline
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.38\linewidth}\vspace{0pt}
+\begin{tabular}[t]{>{\centering\arraybackslash}p{18mm} >{\centering\arraybackslash}p{30mm}}
+\hline
+\buuhead \textbf{ระดับขั้น} & \textbf{ช่วงคะแนน} \\ \hline
+A & 80 ขึ้นไป \\ \hline
+B+ & 75–79 \\ \hline
+B & 70–74 \\ \hline
+C+ & 65–69 \\ \hline
+C & 60–64 \\ \hline
+D+ & 55–59 \\ \hline
+D & 50–54 \\ \hline
+F & ต่ำกว่า 50 \\ \hline
+\end{tabular}
+\end{minipage}
+
+\buusection{ตำราและเอกสาร}
+\begin{itemize}
+\item สมมติ ใจดี. (2567). วงจรไฟฟ้า 1 (พิมพ์ครั้งที่ 2). สำนักพิมพ์ตัวอย่าง.
+\item Example, A. B., \& Sample, C. D. (2023). Fundamentals of electric circuits (5th ed.). Example Press.
+\end{itemize}
+
+\end{document}

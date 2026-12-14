@@ -1,0 +1,108 @@
+<!doctype html>
+<!-- เอกสารแผนการสอน in the BUU Bar theme (grey and gold, BUU emblem), for agents without XeLaTeX.
+     MADE-UP example values (references/tqf3/example-course.md): replace them, keep the layout.
+     The lecturer saves this file next to buu-emblem.png (assets/logos/ in the skill zip),
+     opens it in Chrome or Edge, and prints: Save as PDF, paper A4, margins None,
+     "Background graphics" ticked. -->
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>เอกสารแผนการสอน 99999901 วงจรไฟฟ้า 1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap">
+<style>
+  :root { --gold:#FFCE00; --golddark:#9C7A00; --grey:#4A4A4A; --greysoft:#8C8C8C; --tint:#EBEBEB; }
+  @page { size:A4; margin:0; }
+  * { box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body { font-family:"Sarabun","TH Sarabun New",Tahoma,sans-serif; font-size:11pt; color:var(--grey); margin:0; padding:0 20mm; }
+  /* the bars: grey with a gold line, top and bottom edges of every printed page */
+  .bar-top, .bar-bottom { position:fixed; left:0; right:0; background:var(--grey); }
+  .bar-top { top:0; height:5.4mm; border-bottom:1.4mm solid var(--gold); }
+  .bar-bottom { bottom:0; height:4.2mm; border-top:1.2mm solid var(--gold); }
+  /* the page frame: its empty head and foot repeat on every page as top and bottom margins */
+  table.frame, table.frame > * > tr > td { border:0; padding:0; background:none; }
+  .frame-head { height:18mm; } .frame-foot { height:16mm; }
+  .title { display:flex; align-items:center; gap:5mm; padding-bottom:3mm; border-bottom:1.5pt solid var(--gold); margin-bottom:4mm; }
+  .title img { height:22mm; }
+  .title h1 { font-size:20pt; margin:0; }
+  .title .sub { font-size:13pt; }
+  .title .unit { color:var(--greysoft); }
+  h2 { font-size:13pt; margin:6mm 0 2mm; padding-left:3mm; border-left:1.6mm solid var(--gold); }
+  table { border-collapse:collapse; width:100%; }
+  .doc th, .doc td { border-top:0.6pt solid var(--gold); border-bottom:0.6pt solid var(--gold); padding:1.2mm 2mm; text-align:left; vertical-align:top; }
+  .doc th, .doc tr.total td { background:var(--tint); font-weight:700; }
+  thead { display:table-header-group; }
+  tr { break-inside:avoid; }
+  .doc .c { text-align:center; }
+  .info th { width:40mm; background:none; }
+  .weeks { font-size:10pt; }
+  .two { display:flex; gap:8mm; align-items:flex-start; }
+  .two > table:first-child { flex:1.4; } .two > table:last-child { flex:1; }
+</style>
+</head>
+<body>
+<div class="bar-top"></div><div class="bar-bottom"></div>
+<table class="frame"><thead><tr><td><div class="frame-head"></div></td></tr></thead>
+<tfoot><tr><td><div class="frame-foot"></div></td></tr></tfoot>
+<tbody><tr><td><div class="doc">
+
+<div class="title">
+  <img src="buu-emblem.png" onerror="this.onerror=null;this.src='../logos/buu-emblem.png'" alt="ตรามหาวิทยาลัยบูรพา">
+  <div>
+    <h1>เอกสารแผนการสอน</h1>
+    <div class="sub">99999901 วงจรไฟฟ้า 1 (Electric Circuits I)</div>
+    <div class="unit">ภาควิชาวิศวกรรมตัวอย่าง คณะวิศวกรรมศาสตร์ มหาวิทยาลัยบูรพา</div>
+  </div>
+</div>
+
+<h2>ข้อมูลรายวิชา</h2>
+<table class="info">
+  <tr><th>รหัสและชื่อรายวิชา</th><td>99999901 วงจรไฟฟ้า 1 (Electric Circuits I)</td></tr>
+  <tr><th>จำนวนหน่วยกิต</th><td>3(3-0-6)</td></tr>
+  <tr><th>ภาคเรียน</th><td>ภาคเรียนที่ 2/2569 ชั้นปีที่ 2</td></tr>
+  <tr><th>กลุ่มและเวลาเรียน</th><td>กลุ่ม 01 วันจันทร์ 09:00–11:50 น.</td></tr>
+  <tr><th>อาจารย์ผู้สอน</th><td>ผู้ช่วยศาสตราจารย์ ดร.สมมติ ใจดี</td></tr>
+</table>
+
+<h2>ผลลัพธ์การเรียนรู้ของรายวิชา (CLO)</h2>
+<table class="info">
+  <tr><th>CLO 1</th><td>อธิบายกฎของโอห์ม กฎของเคอร์ชอฟฟ์ และคุณสมบัติขององค์ประกอบวงจรไฟฟ้าพื้นฐานได้ถูกต้อง</td></tr>
+  <tr><th>CLO 2</th><td>วิเคราะห์วงจรไฟฟ้ากระแสตรงด้วยวิธีโนด วิธีเมช และทฤษฎีของเทวินินและนอร์ตันได้</td></tr>
+  <!-- one row per CLO -->
+</table>
+
+<h2>แผนการสอนรายสัปดาห์</h2>
+<table class="weeks">
+  <thead><tr><th class="c">สัปดาห์</th><th>หัวข้อ/รายละเอียด</th><th class="c">ชั่วโมง</th><th>กิจกรรมการเรียนการสอน/สื่อ</th><th class="c">CLO</th></tr></thead>
+  <tbody>
+    <tr><td class="c">1</td><td>บทนำ ปริมาณทางไฟฟ้าและหน่วย แรงดัน กระแส กำลังและพลังงาน</td><td class="c">3</td><td>บรรยาย, ชี้แจงแผนการสอนและเกณฑ์การวัดผล, คำถามในชั้นเรียน</td><td class="c">1</td></tr>
+    <tr><td class="c">2</td><td>องค์ประกอบวงจร ตัวต้านทาน และกฎของโอห์ม</td><td class="c">3</td><td>บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน</td><td class="c">1</td></tr>
+    <tr><td class="c">8</td><td>สอบกลางภาค (เนื้อหาสัปดาห์ที่ 1–7)</td><td class="c">0</td><td>สอบข้อเขียน</td><td class="c">1, 2</td></tr>
+    <!-- one row per week, every week of the มคอ.3 3.1 plan -->
+    <tr class="total"><td></td><td>รวม</td><td class="c">45</td><td></td><td></td></tr>
+  </tbody>
+</table>
+
+<h2>การวัดและประเมินผล</h2>
+<div class="two">
+  <table>
+    <tr><th>องค์ประกอบคะแนน</th><th class="c">สัดส่วน (%)</th></tr>
+    <tr><td>งานที่มอบหมาย</td><td class="c">15</td></tr>
+    <tr><td>สอบกลางภาค (สัปดาห์ที่ 8)</td><td class="c">30</td></tr>
+    <!-- one row per component -->
+    <tr class="total"><td>รวม</td><td class="c">100</td></tr>
+  </table>
+  <table>
+    <tr><th class="c">ระดับขั้น</th><th class="c">ช่วงคะแนน</th></tr>
+    <tr><td class="c">A</td><td class="c">80 ขึ้นไป</td></tr>
+    <tr><td class="c">F</td><td class="c">ต่ำกว่า 50</td></tr>
+    <!-- one row per grade -->
+  </table>
+</div>
+
+<h2>ตำราและเอกสาร</h2>
+<ul>
+  <li>สมมติ ใจดี. (2567). วงจรไฟฟ้า 1 (พิมพ์ครั้งที่ 2). สำนักพิมพ์ตัวอย่าง.</li>
+</ul>
+</div></td></tr></tbody></table>
+</body>
+</html>
