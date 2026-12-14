@@ -1,0 +1,16 @@
+# buu-lecturer-skills — working rules
+
+Public repo of Agent Skills for BUU lecturers. Owner: Nayot. Created 14.12.2026 by Project Desk at his request.
+
+- **Public:** never commit personal data, student data, names of students, phone or ID numbers, keys, tokens,
+  internal URLs that need a BUU login token, or confidential BUU documents. Use made-up examples.
+- One folder per skill under `skills/<skill-name>/` with `SKILL.md` (front matter: `name`, `description`,
+  `version`). The `name` matches the folder, lowercase with hyphens.
+- Keep each skill self-contained: no paths to Nayot's machines, other repos or plugins.
+- Every skill keeps the lecturer in the loop: it drafts, the lecturer checks; it never submits, sends or signs.
+- Add a row to the Skills table in `README.md` for each new skill.
+- Work on a branch `desk/YYYY-MM-DD-<short-name>`; merge to `main` only after Nayot approves.
+
+## Handover
+
+- 14.12.2026: Repo created (public, MIT) with README, CLAUDE.md, empty `skills/`.

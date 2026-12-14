@@ -1,0 +1,44 @@
+# BUU Lecturer Skills
+
+ชุด Agent Skills สำหรับอาจารย์มหาวิทยาลัยบูรพา ช่วยงานในหน้าที่อาจารย์ เช่น
+จัดทำ มคอ.3 และ มคอ.5 ออกข้อสอบและ rubric ตรวจงานและให้ feedback
+โดยอาจารย์ตรวจทุกขั้นตอนก่อนนำไปใช้ (human in the loop)
+
+Agent Skills for Burapha University (BUU) lecturers: course documents, exams,
+grading and other academic duties. Each skill is a folder with a `SKILL.md`
+in the open [Agent Skills](https://agentskills.io) format.
+
+## Skills
+
+| Skill | งาน | สถานะ |
+|---|---|---|
+| _(none yet)_ | | |
+
+## Layout
+
+```
+skills/
+  <skill-name>/
+    SKILL.md        # name, description, steps and rules
+    references/     # optional: templates, examples, forms
+    scripts/        # optional: helper scripts
+```
+
+## Using a skill
+
+- **Claude Code / Claude apps:** copy the skill folder into `~/.claude/skills/`
+  (or upload it as a skill in Claude.ai).
+- **Other agents (for example a Gemini Gem or no-code agent):** paste the body
+  of `SKILL.md` into the agent's instructions and attach its reference files
+  as knowledge. Plugins and MCP are not available on AiPASS seats.
+
+## Rules for every skill
+
+- The lecturer reviews every output. A skill never submits, sends or signs
+  anything on its own (for example it never presses ส่ง มคอ.3).
+- No student personal data in examples or test files (PDPA).
+- Formal Thai (อาจารย์, นิสิต) and Arabic numerals, as BUU documents require.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
