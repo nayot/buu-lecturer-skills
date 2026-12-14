@@ -1,4 +1,4 @@
-# A term calendar from reg and the timetable (task guide of buu-lecturer-skill)
+# A term calendar from reg and the timetable (task guide of BUU Lecturer Skills)
 
 The BUU academic calendar is a public page on reg.buu.ac.th, but this task
 does not fetch it: the lecturer copies it (or takes a screenshot) and pastes

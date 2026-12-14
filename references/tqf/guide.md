@@ -1,4 +1,4 @@
-# Draft a มคอ.3 for tqf.buu.ac.th (task guide of buu-lecturer-skill)
+# Draft a มคอ.3 for tqf.buu.ac.th (task guide of BUU Lecturer Skills)
 
 The TQF BUU system has no API and this task does not touch it. It writes the
 text; the lecturer signs in to https://tqf.buu.ac.th, pastes each block into
