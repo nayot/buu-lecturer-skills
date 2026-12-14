@@ -20,6 +20,15 @@ Public repo of an Agent Skill for BUU lecturers. Owner: Nayot. Created 14.12.202
 
 ## Handover
 
+- 14.12.2026: 1.1.0 on branch `desk/2026-12-14-tqf-4-5-6` (OpenBot Code Desk), at Nayot's request for ready-to-copy
+  มคอ.3–6. `references/tqf/` became `references/tqf3/` (form map `tqf3-form-map.md`, Gem file
+  `tqf3-instructions.md`); new `references/tqf4/`, `tqf5/`, `tqf6/` (guide, form map, input template, example) and
+  `assets/gemini-agent/tqf5-instructions.md`. Sources, read only, nothing saved on the site: มคอ.5 from the live edit
+  form (u59), 14.12.2026; มคอ.4 from the live public read view of one course (ค้นหารายละเอียดรายวิชา (มคอ.3-4)), edit
+  form not seen; มคอ.6 not seen live, written from the 2013 system manual `manual-tqf3_6-2556.pdf`, which the live
+  มคอ.4 and มคอ.5 already differ from. To do: compare the มคอ.4 and มคอ.6 edit forms with a lecturer who has a
+  field-experience course; confirm the ร้อยละ base in มคอ.5 tab 3.1 and the grade rows; no Gem file yet for มคอ.4/6.
+  Not yet tested in Gemini. Not merged.
 - 14.12.2026: At Nayot's request ("click download into zip straight away") the skill moved from
   `skills/buu-lecturer-skill/` to the repo root and was renamed `buu-lecturer-skills-main` to match GitHub's zip
   folder; `dist/` and `tools/build_zips.py` were removed. Not yet tested in Gemini (OpenBot Code Desk).
