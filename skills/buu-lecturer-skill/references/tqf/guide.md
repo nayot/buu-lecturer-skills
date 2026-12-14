@@ -1,22 +1,16 @@
----
-name: buu-tqf
-description: Draft a complete มคอ.3 (TQF 3, รายละเอียดของรายวิชา / course specification) for Burapha University's TQF system (tqf.buu.ac.th) as copy-paste blocks, one per tab (หมวดที่ 1, 2, 3.1, 3.2, 4.1, 4.2, 5, 6), from the lecturer's course description, outline, PLO mapping and earlier มคอ.3. Checks hours, percentages, CLO-PLO coverage and characters the system cannot store, and asks the lecturer to confirm CLOs before the week table. Use when the lecturer says "ทำ มคอ.3", "ร่าง มคอ.3", "เขียน มคอ.3", "กรอก มคอ.3", "เขียน CLO", "ปรับปรุง มคอ.3 จากภาคที่แล้ว", "draft a TQF 3", "course specification for TQF BUU", "write CLOs for my course". Works without plugins, scripts or browser control (Gemini Gems and agents, Claude apps). Never submits: the lecturer pastes each block and presses ส่ง มคอ.3 themselves.
-version: 1.0.0
----
+# Draft a มคอ.3 for tqf.buu.ac.th (task guide of buu-lecturer-skill)
 
-# buu-tqf: draft a มคอ.3 for tqf.buu.ac.th
-
-The TQF BUU system has no API and this skill does not touch it. It writes the
+The TQF BUU system has no API and this task does not touch it. It writes the
 text; the lecturer signs in to https://tqf.buu.ac.th, pastes each block into
 its field and saves each tab. Do all checks yourself (no scripts) and show
 your working so the lecturer can verify it by eye.
 
-Reference files (attach them as knowledge when the platform needs that):
+Reference files for this task:
 
-- `references/tqf-form-map.md`: every tab and field of the system, its limits,
+- `references/tqf/tqf-form-map.md`: every tab and field of the system, its limits,
   and the characters the database cannot store.
-- `references/input-template.md`: what to ask the lecturer for.
-- `references/example-course.md`: a complete made-up worked example (inputs,
+- `references/tqf/input-template.md`: what to ask the lecturer for.
+- `references/tqf/example-course.md`: a complete made-up worked example (inputs,
   checks and every paste block). Follow its layout.
 
 ## Rules
@@ -56,7 +50,7 @@ Reference files (attach them as knowledge when the platform needs that):
 
 ### Stage 1: inputs
 
-Ask for what is missing from `references/input-template.md`, in one short
+Ask for what is missing from `references/tqf/input-template.md`, in one short
 message. The essentials are:
 
 - the course code, name and credits;
@@ -110,7 +104,7 @@ follow APA 7.
 ### Stage 4: check table
 
 Before the final blocks, show the checks with their working. The full list
-of ten checks, with the layout, is in `references/example-course.md`:
+of ten checks, with the layout, is in `references/tqf/example-course.md`:
 
 1. Hours: list each week's hours, then the total and the target.
 2. The 4.1 rates and their sum.

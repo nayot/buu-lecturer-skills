@@ -4,8 +4,12 @@ Public repo of Agent Skills for BUU lecturers. Owner: Nayot. Created 14.12.2026 
 
 - **Public:** never commit personal data, student data, names of students, phone or ID numbers, keys, tokens,
   internal URLs that need a BUU login token, or confidential BUU documents. Use made-up examples.
-- One folder per skill under `skills/<skill-name>/` with `SKILL.md` (front matter: `name`, `description`,
-  `version`). The `name` matches the folder, lowercase with hyphens.
+- One folder per skill under `skills/<skill-name>/` with `SKILL.md` (front matter: `name`, `description`
+  (at most 1,024 bytes; Thai letters take 3), `license`, `metadata.version`). The `name` matches the folder,
+  lowercase with hyphens. This matches Gemini Enterprise's Skills upload rules.
+- After any change under `skills/`, run `python3 tools/build_zips.py` and commit `dist/`. It builds one zip per
+  skill (`<name>/SKILL.md` inside, tests left out) for Gemini's Upload skill and checks the front matter.
+  The repo's own Code > Download ZIP does not work in Gemini (several SKILL.md files in one zip).
 - Keep each skill self-contained: no paths to Nayot's machines, other repos or plugins.
 - Every skill keeps the lecturer in the loop: it drafts, the lecturer checks; it never submits, sends or signs.
 - Add a row to the Skills table in `README.md` for each new skill.
@@ -13,6 +17,11 @@ Public repo of Agent Skills for BUU lecturers. Owner: Nayot. Created 14.12.2026 
 
 ## Handover
 
+- 14.12.2026: At Nayot's request `buu-tqf`, `buu-term-calendar` and `buu-roster` were merged into one skill,
+  `buu-lecturer-skill` 1.0.0: a short SKILL.md routes to `references/<task>/guide.md` (the old SKILL.md bodies);
+  the old paste-in Gem instructions live in `assets/gemini-agent/`. `buu-attendance` (and its Apps Script) was
+  removed from the repo; it is in git history at commit 1a5131d. The notes below about the shared sheet layout and
+  the Apps Script no longer apply.
 - 14.12.2026: `buu-term-calendar`, `buu-roster` and `buu-attendance` 1.0.0 drafted on branch
   `desk/2026-12-14-teaching-ops` (OpenBot Code Desk) for the 14 Jan workshop. The roster layout is shared:
   `skills/buu-roster/references/sheet-layout.md` and `skills/buu-attendance/references/sheet-layout.md` must stay

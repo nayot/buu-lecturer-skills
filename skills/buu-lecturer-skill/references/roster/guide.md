@@ -1,22 +1,17 @@
----
-name: buu-roster
-description: Turn the student list (รายชื่อนิสิต) a Burapha University lecturer copies or saves from reg.buu.ac.th into a Google Sheets roster per course and group, with student ID, title, name, programme, group, W status, email, attendance and score columns and their formulas. Gives a CSV block to paste and split into columns, plus a count check against reg. Use when the lecturer says "ทำรายชื่อนิสิต", "สร้างชีตรายชื่อ", "roster", "ใบเช็คชื่อ", "ตารางคะแนนนิสิต", "นำรายชื่อจาก reg ไปทำ Google Sheet", "make a class list from reg". Works without plugins, scripts or browser control (Gemini Gems and agents, Claude apps). The roster layout is shared with buu-attendance. Never fetches reg itself and never shares the Sheet.
-version: 1.0.0
----
+# A roster Sheet from the reg student list (task guide of buu-lecturer-skill)
 
-# buu-roster: a roster Sheet from the reg student list
-
-reg.buu.ac.th has no API and this skill does not sign in to it. The lecturer
-opens the student list in reg and copies or saves it; this skill turns it
+reg.buu.ac.th has no API and this task does not sign in to it. The lecturer
+opens the student list in reg and copies or saves it; this task turns it
 into rows for a Google Sheet in the layout of
-`references/sheet-layout.md`, which `buu-attendance` fills later.
+`references/roster/sheet-layout.md`, with attendance and score columns the
+lecturer fills during the term.
 
-Reference files (attach them as knowledge when the platform needs that):
+Reference files for this task:
 
-- `references/sheet-layout.md`: the columns, header names, formulas and rules
-  of the roster Sheet. Follow it exactly: buu-attendance and its optional
-  script find columns by these header names.
-- `references/example.md`: a made-up worked example (pasted reg text, CSV,
+- `references/roster/sheet-layout.md`: the columns, header names, formulas and rules
+  of the roster Sheet. Follow it exactly: the formulas depend on these
+  header names and positions.
+- `references/roster/example.md`: a made-up worked example (pasted reg text, CSV,
   formulas, checks).
 
 ## Privacy
@@ -40,7 +35,7 @@ co-teachers, never "anyone with the link".
    for the count check.
 
 The exact columns of reg's page and any download format are **not confirmed**
-in this skill. Read the header row the lecturer pasted and map what is there;
+in this task. Read the header row the lecturer pasted and map what is there;
 ask when a column is unclear.
 
 ## Steps
