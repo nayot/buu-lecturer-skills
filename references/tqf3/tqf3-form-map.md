@@ -5,8 +5,8 @@ source:
 
 - **[seen]**: read on the live edit form on 1 November 2026.
 - **[view]**: read on the live rendered มคอ.3 (the read-only page behind
-  **บันทึก มคอ.3** once a มคอ.3 is locked, and the same layout as
-  **ดูรายละเอียด มคอ.3**) on 14 December 2026. These are the labels the finished
+  **บันทึก มคอ.3** once a มคอ.3 is sent; presumably the same layout as
+  **ดูรายละเอียด มคอ.3**, which was not opened) on 14 December 2026. These are the labels the finished
   document prints. The edit form's own labels were not visible that day and
   may be worded differently.
 - **[inferred]**: neither source shows it. Use the label on the lecturer's
@@ -26,9 +26,10 @@ source:
    - **คัดลอก มคอ.3**: copy from an earlier semester of the same course.
 5. Each tab has its own **บันทึก** button. After saving, a message appears:
    เพิ่มข้อมูลเรียบร้อยแล้ว or แก้ไขข้อมูลเรียบร้อยแล้ว.
-6. **Once a มคอ.3 is locked [view]** (sent, or closed for the term; every
-   มคอ.3 of the current term was, on 14.12.2026), the same บันทึก มคอ.3 icon
-   opens the rendered document only, with no tabs or fields. The list row's columns are
+6. **Once a มคอ.3 is sent [view]**, its row shows a document icon instead of
+   the pencil under บันทึก มคอ.3, and it opens the rendered document only, with
+   no tabs or fields. The list's legend: pencil = บันทึก มคอ.3, envelope =
+   ยืนยันส่ง มคอ.3, smiling face = ส่งมคอ.3 แล้ว, sad face = ยังไม่ได้ส่งมคอ.3. The list row's columns are
    ภาคการศึกษา, รายวิชา, ปีหลักสูตร, กลุ่มที่สอน, หน่วยกิต, สถานะหมวดต่างๆ (one
    icon per tab), บันทึก มคอ.3, ยืนยันส่ง มคอ.3, ส่งออก (a Word file),
    สถานะการส่ง and อนุญาตให้คัดลอก มคอ.3.
@@ -192,4 +193,4 @@ marks a dropped character: fix the text and save that tab again.
 
 **ส่ง มคอ.3** sends the document to the programme. It is a separate action from
 saving the tabs [seen]. Only the lecturer presses it, after reading the
-preview. A locked มคอ.3 can no longer be edited from the list [view].
+preview. A sent มคอ.3 can no longer be edited from the list [view].
