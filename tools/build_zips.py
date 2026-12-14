@@ -54,6 +54,9 @@ def files_of(skill_dir):
 
 def main():
     os.makedirs(DIST, exist_ok=True)
+    for old in os.listdir(DIST):  # zips of removed skills
+        if old.endswith('.zip') and not os.path.isdir(os.path.join(SKILLS, old[:-4])):
+            os.remove(os.path.join(DIST, old))
     failed = False
     for name in sorted(os.listdir(SKILLS)):
         skill_dir = os.path.join(SKILLS, name)

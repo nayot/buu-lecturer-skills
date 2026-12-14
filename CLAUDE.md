@@ -17,6 +17,11 @@ Public repo of Agent Skills for BUU lecturers. Owner: Nayot. Created 14.12.2026 
 
 ## Handover
 
+- 14.12.2026: At Nayot's request `buu-tqf`, `buu-term-calendar` and `buu-roster` were merged into one skill,
+  `buu-lecturer-skill` 1.0.0: a short SKILL.md routes to `references/<task>/guide.md` (the old SKILL.md bodies);
+  the old paste-in Gem instructions live in `assets/gemini-agent/`. `buu-attendance` (and its Apps Script) was
+  removed from the repo; it is in git history at commit 1a5131d. The notes below about the shared sheet layout and
+  the Apps Script no longer apply.
 - 14.12.2026: `buu-term-calendar`, `buu-roster` and `buu-attendance` 1.0.0 drafted on branch
   `desk/2026-12-14-teaching-ops` (OpenBot Code Desk) for the 14 Jan workshop. The roster layout is shared:
   `skills/buu-roster/references/sheet-layout.md` and `skills/buu-attendance/references/sheet-layout.md` must stay
