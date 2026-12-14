@@ -13,4 +13,6 @@ Public repo of Agent Skills for BUU lecturers. Owner: Nayot. Created 14.12.2026 
 
 ## Handover
 
+- 14.12.2026: `buu-tqf` 1.0.0 drafted on branch `desk/2026-12-14-buu-tqf` from the tqf3 skill, rewritten for Gemini
+  (copy-paste blocks, no browser scripts); awaiting Nayot's review (OpenBot Code Desk).
 - 14.12.2026: Repo created (public, MIT) with README, CLAUDE.md, empty `skills/`.

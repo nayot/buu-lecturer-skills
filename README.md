@@ -12,7 +12,7 @@ in the open [Agent Skills](https://agentskills.io) format.
 
 | Skill | งาน | สถานะ |
 |---|---|---|
-| _(none yet)_ | | |
+| [buu-tqf](skills/buu-tqf/) | ร่าง มคอ.3 ครบ 8 แท็บ (หมวดที่ 1–6) สำหรับวางในระบบ TQF (tqf.buu.ac.th) พร้อมตรวจชั่วโมง สัดส่วนคะแนน CLO–PLO และอักขระต้องห้าม ใช้กับ Gemini Gem ได้ ([คู่มือตั้งค่า](skills/buu-tqf/gemini-setup.th.md)) | 1.0.0, ยังไม่ได้ทดสอบบน Gemini |
 
 ## Layout
 
