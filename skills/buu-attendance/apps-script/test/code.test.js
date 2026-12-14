@@ -26,6 +26,10 @@ for (const lang of ['th', 'en']) {
   assert.strictEqual(r.rows[2].held, 2);
 }
 assert.strictEqual(parseReport('Re: something', 'x'), null);
+// subject is a report but the body has no table: kept, with an error
+const bad = parseReport(fx.th.subject, 'ตารางหายไป');
+assert.strictEqual(bad.error, 'no-table');
+assert.strictEqual(bad.date, '2027-01-14');
 // CRLF body and a title with brackets
 const crlf = parseReport('รายงานการเข้าเรียน: EE (lab) (7 ม.ค. 2570)', fx.th.body.replace(/\n/g, '\r\n'));
 assert.strictEqual(crlf.title, 'EE (lab)');
@@ -68,11 +72,13 @@ c = chooseColumn('2027-01-14', 'k3', ['2027-01-14', '2027-01-14 (2)'], ['k1', 'k
 assert.strictEqual(c.header, '2027-01-14 (3)');
 
 // writeReport_ and importReports against small fakes of the Google services
-function fakeSheet(grid) {
+function fakeSheet(grid, maxCols = 26) {
   const notes = grid.map(r => r.map(() => ''));
   const ensure = (r, c) => { while (grid.length < r) { grid.push([]); notes.push([]); }
     for (const row of [grid[r - 1], notes[r - 1]]) while (row.length < c) row.push(''); };
-  const range = (r, c, nr = 1, nc = 1) => ({
+  const range = (r, c, nr = 1, nc = 1) => {
+    if (c + nc - 1 > maxCols) throw new Error('Range out of grid: column ' + (c + nc - 1) + ' > ' + maxCols);
+    return {
     getDisplayValues: () => Array.from({ length: nr }, (_, i) => Array.from({ length: nc }, (_, j) => String((grid[r - 1 + i] || [])[c - 1 + j] ?? ''))),
     getValues() { return this.getDisplayValues(); },
     getNotes: () => Array.from({ length: nr }, (_, i) => Array.from({ length: nc }, (_, j) => (notes[r - 1 + i] || [])[c - 1 + j] || '')),
@@ -80,8 +86,10 @@ function fakeSheet(grid) {
     setValue(v) { ensure(r, c); grid[r - 1][c - 1] = v; return this; },
     setNote(v) { ensure(r, c); notes[r - 1][c - 1] = v; return this; },
     setValues(vs) { vs.forEach((row, i) => row.forEach((v, j) => { ensure(r + i, c + j); grid[r - 1 + i][c - 1 + j] = v; })); return this; },
-  });
+  }; };
   return { grid, notes, getLastColumn: () => Math.max(...grid.map(r => r.length)), getLastRow: () => grid.length,
+    getMaxColumns: () => maxCols,
+    insertColumnsAfter(after, n) { assert.strictEqual(after, maxCols); maxCols += n; },
     getRange: range, getDataRange: () => range(1, 1, grid.length, Math.max(...grid.map(r => r.length))),
     appendRow(row) { grid.push(row.slice()); notes.push(row.map(() => '')); } };
 }
@@ -115,5 +123,23 @@ assert.deepStrictEqual(sheet.grid.slice(1).map(r => r[at]), [1, 1, 1, 0, '-', 1]
 msgs.push({ id: 'm3', subject: fx.th.subject.replace('99999901', '99999902'), body: fx.th.body, date: 3 });
 vm.runInContext('importReports()', ctx);
 assert.strictEqual(logS.grid.length, 3);
+// a report whose table cannot be read is logged once, nothing written
+msgs.push({ id: 'm4', subject: fx.th.subject.replace('14 ม.ค.', '21 ม.ค.'), body: 'ตารางหายไป', date: 4 });
+const width = sheet.getLastColumn();
+vm.runInContext('importReports()', ctx);
+assert.strictEqual(sheet.getLastColumn(), width);
+assert.strictEqual(logS.grid.length, 4);
+assert.strictEqual(logS.grid[3][3], 'อ่านตารางไม่ได้ ตรวจอีเมลนี้หรือใช้ CSV');
+vm.runInContext('importReports()', ctx);
+assert.strictEqual(logS.grid.length, 4);
+// past column Z: a new Sheet has 26 columns; 11 more sessions need columns inserted
+for (let d = 1; d <= 11; d++) {
+  msgs.push({ id: 'n' + d, subject: fx.th.subject.replace('14 ม.ค. 2570', d + ' ก.พ. 2570'), body: fx.th.body, date: 10 + d });
+}
+vm.runInContext('importReports()', ctx);
+assert.ok(sheet.getMaxColumns() > 26);
+assert.strictEqual(sheet.grid[0][27], '2027-02-11');
+assert.deepStrictEqual(sheet.grid.slice(1).map(r => r[27]), [1, 1, 1, 0, '-', 1]);
+assert.strictEqual(logS.grid.length, 15);
 console.log('all tests passed; log rows:');
 logS.grid.slice(1).forEach(r => console.log(' ', r.slice(2).join(' | ')));

@@ -21,6 +21,7 @@
 
 var MARKER = 'การเข้าเรียน';
 var LOG_SHEET = 'บันทึกการนำเข้า';
+var UNREADABLE = 'อ่านตารางไม่ได้ ตรวจอีเมลนี้หรือใช้ CSV';
 var DEFAULTS = { TITLE_FILTER: '', PRESENT_RULE: 'any', LOOKBACK_DAYS: '14', SHEET_NAME: 'รายชื่อ' };
 var TH_MON = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
 var EN_MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -30,7 +31,10 @@ var STUDENT_DOMAIN = 'go.buu.ac.th'; // assumed: student email = student ID @ th
 
 function pad2_(n) { return (n < 10 ? '0' : '') + n; }
 
-/** Parse one report email. Returns null when it is not an attendance report. */
+/**
+ * Parse one report email. Returns null when it is not an attendance report.
+ * When the subject is a report but the body has no table, returns the report with error set.
+ */
 function parseReport(subject, body) {
   var m = /^(?:รายงานการเข้าเรียน|Attendance report): (.*) \((\d{1,2}) (\S+) (\d{4})\)\s*$/.exec(subject || '');
   if (!m) return null;
@@ -56,9 +60,10 @@ function parseReport(subject, body) {
     var attended = times.filter(function (x) { return x && x !== '-'; }).length;
     rows.push({ name: cells[1], email: cells[2].toLowerCase(), times: times, attended: attended, held: held });
   }
-  if (!phases) return null;
-  return { title: m[1], date: date, time: time, phases: phases, rows: rows,
-           key: m[1] + ' | ' + date + ' ' + time };
+  var report = { title: m[1], date: date, time: time, phases: phases || [], rows: rows,
+                 key: m[1] + ' | ' + date + ' ' + time };
+  if (!phases) report.error = 'no-table';
+  return report;
 }
 
 /**
@@ -180,6 +185,11 @@ function importReports() {
       var report = parseReport(msg.getSubject(), msg.getPlainBody());
       if (!report) return;
       if (cfg.TITLE_FILTER && report.title.indexOf(cfg.TITLE_FILTER) < 0) return;
+      if (report.error) {
+        log.appendRow([new Date(), id, report.key, UNREADABLE, '', '', '', '']);
+        done[id] = true;
+        return;
+      }
       var result = writeReport_(sheet, report, cfg.PRESENT_RULE);
       log.appendRow([new Date(), id, report.key, result.header, result.present,
                      result.partial.join(', '), result.unknown.join(', '), result.missing.join(', ')]);
@@ -214,6 +224,8 @@ function writeReport_(sheet, report, rule) {
   var pick = chooseColumn(report.date, report.key, hs, ns);
   var target = pick.index >= 0 ? first + pick.index : first + width;
   var res = matchReport(report, roster, rule);
+  var max = sheet.getMaxColumns();
+  if (target > max) sheet.insertColumnsAfter(max, target - max); // a new Sheet has only 26 columns (A to Z)
   var head = sheet.getRange(1, target);
   head.setNumberFormat('@').setValue(pick.header).setNote(report.key);
   sheet.getRange(2, target, roster.length, 1).setValues(res.values.map(function (v) { return [v]; }));

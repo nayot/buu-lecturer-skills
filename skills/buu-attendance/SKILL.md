@@ -133,6 +133,9 @@ has none, and the script needs only the lecturer's own Gmail and Sheet.
 Every import is logged in the tab บันทึกการนำเข้า (session, column, present
 count, partial, unknown emails, absent IDs); an email already logged is
 skipped, and a re-sent report for the same session replaces its column.
+A report whose table cannot be read is logged as "อ่านตารางไม่ได้ ตรวจอีเมลนี้หรือใช้ CSV"
+and nothing is written (use the CSV route for that session). Past column Z
+the script inserts columns (a new Sheet has only 26).
 
 Tested: the parsing, matching and column logic against an email and a CSV
 rendered from the app's own template code, and the import loop against

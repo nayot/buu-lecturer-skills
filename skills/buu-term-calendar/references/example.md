@@ -75,7 +75,7 @@
 
 ## ไฟล์ .ics
 
-คัดลอกทั้งกล่อง วางใน Notepad หรือ TextEdit (ข้อความธรรมดา) บันทึกชื่อ `term.ics` แบบ UTF-8
+คัดลอกทั้งกล่อง วางใน Notepad หรือ TextEdit (ข้อความธรรมดา) บันทึกชื่อ `term.ics` แบบ UTF-8 (Notepad: ชนิดไฟล์ "ไฟล์ทั้งหมด")
 
 ```
 BEGIN:VCALENDAR

@@ -95,7 +95,8 @@ Give, in this order:
 3. **Entry steps**:
    - create a new Google Sheet named `<รหัสวิชา> กลุ่ม <n> ภาค <ภาค>-<ปี>` and
      rename the tab to `รายชื่อ`;
-   - select column B and set Format > Number > Plain text (keeps IDs as text);
+   - select column B and row 1 and set Format > Number > Plain text (keeps IDs
+     as text and date headers like `2027-01-14` from turning into dates);
    - click A1, paste, then choose **Split text to columns** from the paste
      icon (or Data > Split text to columns, separator comma);
    - paste each formula into row 2 and fill down;

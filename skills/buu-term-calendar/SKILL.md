@@ -105,7 +105,8 @@ CSV), numbered `(ครั้งที่ n)`; all-day rows with `True`.
 Then the import steps:
 
 1. Make the file: paste the block into Notepad (Windows) or TextEdit in plain
-   text mode (Mac), save as `term.ics` (or `term.csv`), encoding UTF-8. For CSV
+   text mode (Mac), save as `term.ics` (or `term.csv`), encoding UTF-8; in Notepad choose
+   "All files" as the type, or it saves `term.ics.txt`. For CSV
    without a text editor: paste into a new Google Sheet at A1, Split text to
    columns, then File > Download > CSV.
 2. On a computer (import is not in the phone app), open Google Calendar >
