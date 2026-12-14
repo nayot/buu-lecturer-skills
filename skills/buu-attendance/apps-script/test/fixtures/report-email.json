@@ -1,0 +1,10 @@
+{
+ "th": {
+  "subject": "รายงานการเข้าเรียน: 99999901 กลุ่ม 1 (14 ม.ค. 2570)",
+  "body": "การเข้าเรียน: 99999901 กลุ่ม 1\n14 ม.ค. 2570, 13:00 (Asia/Bangkok)\n\nเช็คชื่อเข้าเรียน: 5\nเช็คชื่อออก: 4\nจำนวนนักศึกษาทั้งหมด: 5\n\n| # | ชื่อ | อีเมล | เช็คชื่อเข้าเรียน | เช็คชื่อออก | จำนวนครั้ง |\n|---|---|---|---|---|---|\n| 1 | นาย ก ตัวอย่าง | 99000001@go.buu.ac.th | 13:02:11 | 15:55:03 | 2/2 |\n| 2 | นาย ค ตัวอย่าง | 99000003@go.buu.ac.th | 13:03:40 | 15:55:30 | 2/2 |\n| 3 | นางสาว ข ตัวอย่าง | 99000002@go.buu.ac.th | 13:04:05 | - | 1/2 |\n| 4 | Fah Example | fah.example@example.com | 13:06:52 | 15:56:10 | 2/2 |\n| 5 | นาย ซ ตัวอย่าง | 99000099@go.buu.ac.th | 13:09:15 | 15:57:00 | 2/2 |\n\nดูออนไลน์: https://attendance.example/sessions/0/report"
+ },
+ "en": {
+  "subject": "Attendance report: 99999901 กลุ่ม 1 (14 Jan 2027)",
+  "body": "Attendance: 99999901 กลุ่ม 1\n14 Jan 2027, 13:00 (Asia/Bangkok)\n\nCheck-in: 5\nCheck-out: 4\nStudents in total: 5\n\n| # | Name | Email | Check-in | Check-out | Checks |\n|---|---|---|---|---|---|\n| 1 | นาย ก ตัวอย่าง | 99000001@go.buu.ac.th | 13:02:11 | 15:55:03 | 2/2 |\n| 2 | นาย ค ตัวอย่าง | 99000003@go.buu.ac.th | 13:03:40 | 15:55:30 | 2/2 |\n| 3 | นางสาว ข ตัวอย่าง | 99000002@go.buu.ac.th | 13:04:05 | - | 1/2 |\n| 4 | Fah Example | fah.example@example.com | 13:06:52 | 15:56:10 | 2/2 |\n| 5 | นาย ซ ตัวอย่าง | 99000099@go.buu.ac.th | 13:09:15 | 15:57:00 | 2/2 |\n\nView it online: https://attendance.example/sessions/0/report"
+ }
+}

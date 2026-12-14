@@ -13,6 +13,12 @@ Public repo of Agent Skills for BUU lecturers. Owner: Nayot. Created 14.12.2026 
 
 ## Handover
 
+- 14.12.2026: `buu-term-calendar`, `buu-roster` and `buu-attendance` 1.0.0 drafted on branch
+  `desk/2026-12-14-teaching-ops` (OpenBot Code Desk) for the 14 Jan workshop. The roster layout is shared:
+  `skills/buu-roster/references/sheet-layout.md` and `skills/buu-attendance/references/sheet-layout.md` must stay
+  identical. The attendance Apps Script is tested in Node only (`node skills/buu-attendance/apps-script/test/code.test.js`);
+  its fixtures were rendered from the attendance app's own email template. Unconfirmed: reg's student-list format,
+  student email = ID@go.buu.ac.th, Gemini's Calendar and Sheets write access, Apps Script permission at BUU.
 - 14.12.2026: `buu-tqf` 1.0.0 drafted on branch `desk/2026-12-14-buu-tqf` from the tqf3 skill, rewritten for Gemini
   (copy-paste blocks, no browser scripts) (OpenBot Code Desk). Approved by Nayot and merged to `main` the same day
   (Project Desk). Not yet tested in Gemini; some TQF field labels are inferred (see the form map).
