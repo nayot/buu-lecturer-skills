@@ -46,8 +46,8 @@ Nothing to type. All five items come from the มคอ.3 and registration:
 4. ภาคการศึกษา/ปีการศึกษา
 5. สถานที่เรียน
 
-Check them; if one is wrong, fix it in the มคอ.3 or ask the faculty's TQF
-officer.
+Check them. If one is wrong, ask the faculty's TQF officer [inferred]: a sent
+มคอ.3 cannot be edited by the lecturer.
 
 ## หมวดที่ 2 การจัดการเรียนการสอนของรายวิชา
 
@@ -60,13 +60,14 @@ officer.
   - **ระบุสาเหตุที่การสอนจริงต่างจากแผนการสอนหากมีความแตกต่างเกิน 25%**: a
     text box, needed only when the actual hours differ from the plan by more
     than 25%.
-- **The 25% rule** [seen in the label]: |actual − plan| / plan > 0.25. A week
-  planned at 0 hours (exam week) needs a reason if any hours were taught.
+- **The 25% rule**: the label is [seen]; how to apply it is [inferred]:
+  |actual - plan| / plan > 0.25. A week planned at 0 hours (exam week) needs a
+  reason if any hours were taught.
 
 ### Tab 2.2: 2. หัวข้อที่สอนไม่ครอบคลุมตามแผน [seen]
 
-- Hint on the page: ระบุหัวข้อที่สอนไม่ครอบคลุมตามแผน และพิจารณานัยสำคัญของหัวข้อต่อ
-  ผลการเรียนรู้ของรายวิชาและหลักสูตร ในกรณีที่มีนัยสำคัญให้เสนอแนวทางชดเชย.
+- Hint on the page (shortened): "ระบุหัวข้อที่สอนไม่ครอบคลุมตามแผน และพิจารณานัยสำคัญ…
+  ในกรณีที่มีนัยสำคัญให้เสนอแนวทางชดเชย".
 - **10 rows**, each with three text boxes and a ลบ link:
   - หัวข้อที่สอนไม่ครอบคลุมตามแผน;
   - นัยสำคัญของหัวข้อที่สอนไม่ครอบคลุมตามแผน;
