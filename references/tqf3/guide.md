@@ -7,10 +7,10 @@ your working so the lecturer can verify it by eye.
 
 Reference files for this task:
 
-- `references/tqf/tqf-form-map.md`: every tab and field of the system, its limits,
+- `references/tqf3/tqf3-form-map.md`: every tab and field of the system, its limits,
   and the characters the database cannot store.
-- `references/tqf/input-template.md`: what to ask the lecturer for.
-- `references/tqf/example-course.md`: a complete made-up worked example (inputs,
+- `references/tqf3/input-template.md`: what to ask the lecturer for.
+- `references/tqf3/example-course.md`: a complete made-up worked example (inputs,
   checks and every paste block). Follow its layout.
 
 ## Rules
@@ -50,7 +50,7 @@ Reference files for this task:
 
 ### Stage 1: inputs
 
-Ask for what is missing from `references/tqf/input-template.md`, in one short
+Ask for what is missing from `references/tqf3/input-template.md`, in one short
 message. The essentials are:
 
 - the course code, name and credits;
@@ -104,7 +104,7 @@ follow APA 7.
 ### Stage 4: check table
 
 Before the final blocks, show the checks with their working. The full list
-of ten checks, with the layout, is in `references/tqf/example-course.md`:
+of ten checks, with the layout, is in `references/tqf3/example-course.md`:
 
 1. Hours: list each week's hours, then the total and the target.
 2. The 4.1 rates and their sum.

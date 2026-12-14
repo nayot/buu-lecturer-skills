@@ -1,10 +1,13 @@
 # BUU Lecturer Skills
 
 Skill สำหรับอาจารย์มหาวิทยาลัยบูรพา ใช้กับ Gemini Enterprise (เมนู Skills) หรือ Claude
-ช่วยงาน 3 อย่าง โดยอาจารย์ตรวจทุกขั้นตอนก่อนนำไปใช้ (human in the loop)
+ช่วยงาน 3 กลุ่ม โดยอาจารย์ตรวจทุกขั้นตอนก่อนนำไปใช้ (human in the loop)
 
-1. **ร่าง มคอ.3** ครบ 8 แท็บสำหรับวางในระบบ TQF (tqf.buu.ac.th) พร้อมตรวจชั่วโมง สัดส่วนคะแนน
-   CLO–PLO และอักขระต้องห้าม
+1. **ร่าง มคอ. พร้อมคัดลอกไปวางในระบบ TQF** (tqf.buu.ac.th) ทีละแท็บ พร้อมตารางตรวจ
+   - **มคอ.3** รายละเอียดของรายวิชา ครบ 8 แท็บ ตรวจชั่วโมง สัดส่วนคะแนน CLO–PLO และอักขระต้องห้าม
+   - **มคอ.5** รายงานผลรายวิชา รายกลุ่ม ตรวจชั่วโมงสอนจริงเทียบแผน (เกิน 25% ต้องระบุสาเหตุ) จำนวนนิสิตและการกระจายเกรด
+   - **มคอ.4** และ **มคอ.6** สำหรับรายวิชาฝึกงาน สหกิจศึกษา และฝึกปฏิบัติ (ยังไม่ได้เทียบกับหน้าจอกรอกจริง
+     ให้ตรวจชื่อช่องกับหน้าจอของท่าน)
 2. **ปฏิทินสอนประจำภาค** จากปฏิทินการศึกษาใน reg และตารางสอน เป็นไฟล์ .ics หรือ CSV สำหรับ
    Google Calendar (งดวันหยุดและช่วงสอบกลางภาค มีวันสอบ วันส่งต้นฉบับข้อสอบ และวันส่งเกรด)
 3. **ชีตรายชื่อนิสิต** ใน Google Sheets จากรายชื่อที่คัดลอกจาก reg พร้อมคอลัมน์การเข้าเรียนและคะแนน
@@ -19,7 +22,7 @@ Skill สำหรับอาจารย์มหาวิทยาลัย�
 ถ้าไม่มีเมนู Skills หรือต้องการรายละเอียด ดู [คู่มือตั้งค่า](gemini-setup.th.md)
 (มีวิธีสร้าง Gem แยกตามงานแทน)
 
-Status: 1.0.0, not yet tested in Gemini.
+Status: 1.1.0, not yet tested in Gemini.
 
 ## Install in Claude
 
@@ -31,12 +34,15 @@ or upload the same zip as a skill in Claude.ai. Not yet tested in Claude.
 The repo itself is the skill, so GitHub's Download ZIP works as is.
 
 ```
-SKILL.md              # the skill: name, description, routes to the three tasks
+SKILL.md              # the skill: name, description, routes to the six tasks
 references/
-  tqf/                # มคอ.3: guide, TQF form map, input template, example
+  tqf3/               # มคอ.3: guide, TQF form map, input template, example
+  tqf4/               # มคอ.4 (field experience): the same four files
+  tqf5/               # มคอ.5 (course report): the same four files
+  tqf6/               # มคอ.6 (field-experience report): the same four files
   term-calendar/      # term calendar: guide, reg calendar notes, template, example
   roster/             # student roster: guide, sheet layout, example
-assets/gemini-agent/  # paste-in instructions for a Gem, one per task
+assets/gemini-agent/  # paste-in instructions for a Gem (มคอ.3, มคอ.5, calendar, roster)
 gemini-setup.th.md    # setup guide (Thai)
 README.md, CLAUDE.md, LICENSE
 ```
@@ -44,7 +50,7 @@ README.md, CLAUDE.md, LICENSE
 ## Rules
 
 - The lecturer reviews every output. The skill never submits, sends or signs anything on its own
-  (for example it never presses ส่ง มคอ.3).
+  (for example it never presses ส่ง มคอ.3 or ยืนยันส่ง มคอ.5).
 - No student personal data in examples or test files (PDPA). Examples are made up.
 - Formal Thai (อาจารย์, นิสิต) and Arabic numerals, as BUU documents require.
 
