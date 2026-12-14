@@ -22,7 +22,7 @@ Skill สำหรับอาจารย์มหาวิทยาลัย�
 ถ้าไม่มีเมนู Skills หรือต้องการรายละเอียด ดู [คู่มือตั้งค่า](gemini-setup.th.md)
 (มีวิธีสร้าง Gem แยกตามงานแทน)
 
-Status: 1.1.0, not yet tested in Gemini.
+Status: 1.1.1, not yet tested in Gemini.
 
 ## Install in Claude
 

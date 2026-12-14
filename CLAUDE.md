@@ -20,6 +20,13 @@ Public repo of an Agent Skill for BUU lecturers. Owner: Nayot. Created 14.12.202
 
 ## Handover
 
+- 14.12.2026: 1.1.1 on branch `desk/2026-12-14-tqf3-fields` (OpenBot Code Desk), at Nayot's question whether the
+  skill has every มคอ.3 field. The live edit form could not be opened (the term's มคอ.3 were already sent, and a sent
+  one opens as a read-only rendered view), so the form map's labels now come from that view, tagged [view] next to the 1 November
+  edit-form notes [seen]. Item 5 is the objectives; printed labels for items 3, 6, 7, 8, 9, 10, the 3.1 columns
+  (with a new ผู้สอน column whose source is unknown), the advising-hours item, 4.1, 4.2, 5 and 6; the example's
+  paste-block labels follow them. Still open: the หลัก/รอง rule in หมวด 2, how a lecturer sets the hidden 4.1 %,
+  and the edit form's own labels. Check them with a lecturer whose มคอ.3 is still open. Not merged.
 - 14.12.2026: 1.1.0 on branch `desk/2026-12-14-tqf-4-5-6` (OpenBot Code Desk), at Nayot's request for ready-to-copy
   มคอ.3–6. `references/tqf/` became `references/tqf3/` (form map `tqf3-form-map.md`, Gem file
   `tqf3-instructions.md`); new `references/tqf4/`, `tqf5/`, `tqf6/` (guide, form map, input template, example) and

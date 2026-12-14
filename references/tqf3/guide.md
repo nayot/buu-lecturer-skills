@@ -150,6 +150,7 @@ End with the entry notes:
 - press **บันทึก** on every tab and look for the green message
   (เพิ่มข้อมูลเรียบร้อยแล้ว or แก้ไขข้อมูลเรียบร้อยแล้ว);
 - 3.2 needs the lesson plan file attached (แนบแผนการสอน);
+- in 4.1 the % is a hidden field: type it only if the row offers a % box;
 - open **ดูรายละเอียด มคอ.3** and search the page for "?": each one is a dropped
   character to fix;
 - **the lecturer presses ส่ง มคอ.3 themselves**, when they are satisfied. This
