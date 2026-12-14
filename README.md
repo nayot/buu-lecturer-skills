@@ -13,6 +13,9 @@ in the open [Agent Skills](https://agentskills.io) format.
 | Skill | งาน | สถานะ |
 |---|---|---|
 | [buu-tqf](skills/buu-tqf/) | ร่าง มคอ.3 ครบ 8 แท็บ (หมวดที่ 1–6) สำหรับวางในระบบ TQF (tqf.buu.ac.th) พร้อมตรวจชั่วโมง สัดส่วนคะแนน CLO–PLO และอักขระต้องห้าม ใช้กับ Gemini Gem ได้ ([คู่มือตั้งค่า](skills/buu-tqf/gemini-setup.th.md)) | 1.0.0, ยังไม่ได้ทดสอบบน Gemini |
+| [buu-term-calendar](skills/buu-term-calendar/) | ทำปฏิทินสอนประจำภาคจากปฏิทินการศึกษาใน reg และตารางสอน: คาบสอนรายสัปดาห์ (งดวันหยุดและช่วงสอบกลางภาค) วันเปิดปิดภาค ช่วงสอบ วันส่งต้นฉบับข้อสอบ วันส่งเกรด และ มคอ.5 เป็นไฟล์ .ics หรือ CSV สำหรับนำเข้า Google Calendar ([คู่มือตั้งค่า](skills/buu-term-calendar/gemini-setup.th.md)) | 1.0.0, ยังไม่ได้ทดสอบบน Gemini |
+| [buu-roster](skills/buu-roster/) | ทำชีตรายชื่อนิสิตใน Google Sheets จากรายชื่อที่คัดลอกจาก reg (รหัส ชื่อ สาขา กลุ่ม สถานะ W อีเมล) พร้อมคอลัมน์การเข้าเรียนและคะแนน ([คู่มือตั้งค่า](skills/buu-roster/gemini-setup.th.md)) | 1.0.0, ยังไม่ได้ทดสอบบน Gemini |
+| [buu-attendance](skills/buu-attendance/) | เติมการเข้าเรียนลงชีตรายชื่อจากระบบเช็คชื่อ eng-ai.buu.ac.th/attendance (อีเมลรายงานหรือ CSV) จับคู่ด้วยอีเมล แจ้งคนขาดและอีเมลที่ไม่พบ มี Apps Script ให้เติมอัตโนมัติทุกชั่วโมง (ทางเลือก) ([คู่มือตั้งค่า](skills/buu-attendance/gemini-setup.th.md)) | 1.0.0, ยังไม่ได้ทดสอบบน Gemini; สคริปต์ทดสอบด้วย Node เท่านั้น |
 
 ## Layout
 
