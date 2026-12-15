@@ -125,12 +125,13 @@ Fix every ✗ before Stage 7, or ask.
 In tab order: 2.1, 2.2, 2.3, 3.1 (items 5 and 6 only, the numbers are the
 system's), 3.2, 4, 5 (1.2, 2.1, 2.2), 6.
 
-- A heading per tab, then **one fenced code block per text box**, plain text
-  (no markdown inside; "- " for list lines).
-- 2.1: one line per week as `สัปดาห์ที่ N: จำนวนชั่วโมงที่สอนจริง X`, then a block for
-  the reason only on the weeks that need one.
+- The copy-block rule in SKILL.md: a heading per tab, the box label, then
+  **one `text` block per text box**, short values too. Plain text inside
+  ("- " for list lines).
+- 2.1: per week the label `สัปดาห์ที่ N` and a block with the hours taught,
+  then a block for the reason only on the weeks that need one.
 - Table tabs (2.2, 2.3, 3.2, 4): row by row, one block per column.
-- Radio buttons as plain text: `ประสิทธิผล: มี`.
+- Radio buttons are picked, not pasted: a plain line `ประสิทธิผล (เลือก): มี`.
 
 End with the entry notes:
 

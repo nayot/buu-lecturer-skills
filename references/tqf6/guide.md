@@ -72,7 +72,8 @@ improvement plan.
 
 ### Stage 5: paste blocks
 
-One heading per หมวด, the item label (from the manual), then **one fenced code
-block per item**, plain text. End with: save every หมวด; attach the survey
+One heading per หมวด, the item label (from the manual), then **one `text`
+block per item**, plain text, short values too (the copy-block rule in
+SKILL.md). End with: save every หมวด; attach the survey
 results if the screen asks; read ดูรายละเอียด มคอ.6 and search for "?";
 **the lecturer presses ยืนยันส่ง มคอ.6 themselves**.

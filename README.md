@@ -1,7 +1,8 @@
 # BUU Lecturer Skills
 
 Skill สำหรับอาจารย์มหาวิทยาลัยบูรพา ใช้กับ Gemini Enterprise (เมนู Skills) หรือ Claude
-ช่วยงาน 3 กลุ่ม โดยอาจารย์ตรวจทุกขั้นตอนก่อนนำไปใช้ (human in the loop)
+ช่วยงาน 4 กลุ่ม โดยอาจารย์ตรวจทุกขั้นตอนก่อนนำไปใช้ (human in the loop)
+ข้อความที่ต้องคัดลอกไปวางจะอยู่ในกล่องข้อความ (text block) ช่องละ 1 กล่อง กดปุ่ม Copy แล้ววางได้ทันที
 
 1. **ร่าง มคอ. พร้อมคัดลอกไปวางในระบบ TQF** (tqf.buu.ac.th) ทีละแท็บ พร้อมตารางตรวจ
    - **มคอ.3** รายละเอียดของรายวิชา ครบ 8 แท็บ ตรวจชั่วโมง สัดส่วนคะแนน CLO–PLO และอักขระต้องห้าม
@@ -11,6 +12,8 @@ Skill สำหรับอาจารย์มหาวิทยาลัย�
 2. **ปฏิทินสอนประจำภาค** จากปฏิทินการศึกษาใน reg และตารางสอน เป็นไฟล์ .ics หรือ CSV สำหรับ
    Google Calendar (งดวันหยุดและช่วงสอบกลางภาค มีวันสอบ วันส่งต้นฉบับข้อสอบ และวันส่งเกรด)
 3. **ชีตรายชื่อนิสิต** ใน Google Sheets จากรายชื่อที่คัดลอกจาก reg พร้อมคอลัมน์การเข้าเรียนและคะแนน
+4. **เอกสาร PDF** เช่น เอกสารแผนการสอน (แนบใน มคอ.3 แท็บ 3.2) ในธีม BUU Bar สีเทาทอง พร้อมตรามหาวิทยาลัย
+   (ถ้า Gemini สร้าง PDF เองไม่ได้ จะให้ไฟล์ HTML ที่อาจารย์สั่งพิมพ์เป็น PDF จาก Chrome)
 
 ## ติดตั้งใน Gemini (3 ขั้น)
 
@@ -22,7 +25,7 @@ Skill สำหรับอาจารย์มหาวิทยาลัย�
 ถ้าไม่มีเมนู Skills หรือต้องการรายละเอียด ดู [คู่มือตั้งค่า](gemini-setup.th.md)
 (มีวิธีสร้าง Gem แยกตามงานแทน)
 
-Status: 1.1.1, not yet tested in Gemini.
+Status: 1.2.0, not yet tested in Gemini.
 
 ## Install in Claude
 
@@ -34,7 +37,7 @@ or upload the same zip as a skill in Claude.ai. Not yet tested in Claude.
 The repo itself is the skill, so GitHub's Download ZIP works as is.
 
 ```
-SKILL.md              # the skill: name, description, routes to the six tasks
+SKILL.md              # the skill: name, description, routes to the seven tasks, copy-block rule
 references/
   tqf3/               # มคอ.3: guide, TQF form map, input template, example
   tqf4/               # มคอ.4 (field experience): the same four files
@@ -42,7 +45,11 @@ references/
   tqf6/               # มคอ.6 (field-experience report): the same four files
   term-calendar/      # term calendar: guide, reg calendar notes, template, example
   roster/             # student roster: guide, sheet layout, example
-assets/gemini-agent/  # paste-in instructions for a Gem (มคอ.3, มคอ.5, calendar, roster)
+  documents/          # PDF documents (เอกสารแผนการสอน) in the BUU Bar theme: guide
+assets/
+  gemini-agent/       # paste-in instructions for a Gem (มคอ.3, มคอ.5, calendar, roster)
+  pdf-theme/          # BUU Bar theme (XeLaTeX), lesson-plan template (.tex and .html)
+  logos/              # BUU emblem, BUU ENG and BUU BBS modern logos (BUU trademarks)
 gemini-setup.th.md    # setup guide (Thai)
 README.md, CLAUDE.md, LICENSE
 ```
@@ -56,4 +63,5 @@ README.md, CLAUDE.md, LICENSE
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). The logos in `assets/logos/` are trademarks of Burapha University
+and are not covered by the MIT licence (see [assets/logos/README.md](assets/logos/README.md)).
