@@ -30,7 +30,8 @@ Public repo of an Agent Skill for BUU lecturers. Owner: Nayot. Created 14.12.202
   documents (Teaching Desk's buueng-theme, the 15 Dec workshop programme): grey bar with a gold line on the top and
   bottom edges, emblem title block, gold rules, light grey table heads, Sarabun. The .tex compiles with xelatex (2 pages,
   fonts embedded); the .html prints in headless Chromium. The description grew to 1,006 bytes (limit 1,024): shorten
-  the calendar clause again before adding words. Not tested in Gemini. Not merged.
+  the calendar clause again before adding words. Not tested in Gemini. Approved by Nayot and merged to `main`
+  15.12.2026 (OpenBot Code Desk).
 - 14.12.2026: 1.1.1 on branch `desk/2026-12-14-tqf3-fields` (OpenBot Code Desk), at Nayot's question whether the
   skill has every มคอ.3 field. The live edit form could not be opened (the term's มคอ.3 were already sent, and a sent
   one opens as a read-only rendered view), so the form map's labels now come from that view, tagged [view] next to the 1 November
