@@ -12,8 +12,8 @@ Skill สำหรับอาจารย์มหาวิทยาลัย�
 2. **ปฏิทินสอนประจำภาค** จากปฏิทินการศึกษาใน reg และตารางสอน เป็นไฟล์ .ics หรือ CSV สำหรับ
    Google Calendar (งดวันหยุดและช่วงสอบกลางภาค มีวันสอบ วันส่งต้นฉบับข้อสอบ และวันส่งเกรด)
 3. **ชีตรายชื่อนิสิต** ใน Google Sheets จากรายชื่อที่คัดลอกจาก reg พร้อมคอลัมน์การเข้าเรียนและคะแนน
-4. **เอกสาร PDF** เช่น เอกสารแผนการสอน (แนบใน มคอ.3 แท็บ 3.2) ในธีม BUU Bar สีเทาทอง พร้อมตรามหาวิทยาลัย
-   (ถ้า Gemini สร้าง PDF เองไม่ได้ จะให้ไฟล์ HTML ที่อาจารย์สั่งพิมพ์เป็น PDF จาก Chrome)
+4. **เอกสาร PDF** เช่น เอกสารแผนการสอน (แนบใน มคอ.3 แท็บ 3.2) แบบเรียบ ตัวอักษรสีดำ ไม่มีสีและโลโก้
+   (ถ้า Gemini สร้าง PDF เองไม่ได้ จะให้ข้อความ HTML ที่อาจารย์บันทึกเป็นไฟล์แล้วสั่งพิมพ์เป็น PDF จาก Chrome)
 
 ## ติดตั้งใน Gemini (3 ขั้น)
 
@@ -25,7 +25,7 @@ Skill สำหรับอาจารย์มหาวิทยาลัย�
 ถ้าไม่มีเมนู Skills หรือต้องการรายละเอียด ดู [คู่มือตั้งค่า](gemini-setup.th.md)
 (มีวิธีสร้าง Gem แยกตามงานแทน)
 
-Status: 1.2.0, not yet tested in Gemini.
+Status: 1.2.1, not yet tested in Gemini.
 
 ## Install in Claude
 
@@ -45,11 +45,10 @@ references/
   tqf6/               # มคอ.6 (field-experience report): the same four files
   term-calendar/      # term calendar: guide, reg calendar notes, template, example
   roster/             # student roster: guide, sheet layout, example
-  documents/          # PDF documents (เอกสารแผนการสอน) in the BUU Bar theme: guide
+  documents/          # plain PDF documents (เอกสารแผนการสอน): guide
 assets/
   gemini-agent/       # paste-in instructions for a Gem (มคอ.3, มคอ.5, calendar, roster)
-  pdf-theme/          # BUU Bar theme (XeLaTeX), lesson-plan template (.tex and .html)
-  logos/              # BUU emblem, BUU ENG and BUU BBS modern logos (BUU trademarks)
+  templates/          # plain lesson-plan template (.html and .tex)
 gemini-setup.th.md    # setup guide (Thai)
 README.md, CLAUDE.md, LICENSE
 ```
@@ -63,5 +62,4 @@ README.md, CLAUDE.md, LICENSE
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE). The logos in `assets/logos/` are trademarks of Burapha University
-and are not covered by the MIT licence (see [assets/logos/README.md](assets/logos/README.md)).
+MIT. See [LICENSE](LICENSE).

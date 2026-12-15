@@ -1,57 +1,38 @@
 <!doctype html>
-<!-- เอกสารแผนการสอน in the BUU Bar theme (grey and gold, BUU emblem), for agents without XeLaTeX.
+<!-- เอกสารแผนการสอน, plain layout: black text on white, no colour, no logos, no images.
      MADE-UP example values (references/tqf3/example-course.md): replace them, keep the layout.
-     The lecturer saves this file next to buu-emblem.png (assets/logos/ in the skill zip),
-     opens it in Chrome or Edge, and prints: Save as PDF, paper A4, margins None,
-     "Background graphics" ticked. -->
+     The lecturer saves this file as lesson-plan.html, opens it in Chrome or Edge,
+     and prints: Save as PDF, paper A4,
+     untick Headers and footers. -->
 <html lang="th">
 <head>
 <meta charset="utf-8">
 <title>เอกสารแผนการสอน 99999901 วงจรไฟฟ้า 1</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap">
 <style>
-  :root { --gold:#FFCE00; --golddark:#9C7A00; --grey:#4A4A4A; --greysoft:#8C8C8C; --tint:#EBEBEB; }
-  @page { size:A4; margin:0; }
-  * { box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-  body { font-family:"Sarabun","TH Sarabun New",Tahoma,sans-serif; font-size:11pt; color:var(--grey); margin:0; padding:0 20mm; }
-  /* the bars: grey with a gold line, top and bottom edges of every printed page */
-  .bar-top, .bar-bottom { position:fixed; left:0; right:0; background:var(--grey); }
-  .bar-top { top:0; height:5.4mm; border-bottom:1.4mm solid var(--gold); }
-  .bar-bottom { bottom:0; height:4.2mm; border-top:1.2mm solid var(--gold); }
-  /* the page frame: its empty head and foot repeat on every page as top and bottom margins */
-  table.frame, table.frame > * > tr > td { border:0; padding:0; background:none; }
-  .frame-head { height:18mm; } .frame-foot { height:16mm; }
-  .title { display:flex; align-items:center; gap:5mm; padding-bottom:3mm; border-bottom:1.5pt solid var(--gold); margin-bottom:4mm; }
-  .title img { height:22mm; }
-  .title h1 { font-size:20pt; margin:0; }
-  .title .sub { font-size:13pt; }
-  .title .unit { color:var(--greysoft); }
-  h2 { font-size:13pt; margin:6mm 0 2mm; padding-left:3mm; border-left:1.6mm solid var(--gold); }
+  @page { size:A4; margin:20mm; }
+  body { font-family:"Sarabun","TH Sarabun New",Tahoma,sans-serif; font-size:11pt; color:#000; background:#fff; margin:0 auto; max-width:170mm; }
+  .title { text-align:center; margin-bottom:6mm; }
+  .title h1 { font-size:18pt; margin:0 0 1mm; }
+  .title div { font-size:12pt; }
+  h2 { font-size:13pt; margin:6mm 0 2mm; }
   table { border-collapse:collapse; width:100%; }
-  .doc th, .doc td { border-top:0.6pt solid var(--gold); border-bottom:0.6pt solid var(--gold); padding:1.2mm 2mm; text-align:left; vertical-align:top; }
-  .doc th, .doc tr.total td { background:var(--tint); font-weight:700; }
+  th, td { border:0.6pt solid #000; padding:1.2mm 2mm; text-align:left; vertical-align:top; }
+  th, tr.total td { font-weight:700; }
   thead { display:table-header-group; }
   tr { break-inside:avoid; }
-  .doc .c { text-align:center; }
-  .info th { width:40mm; background:none; }
+  .c { text-align:center; }
+  .info th { width:40mm; }
   .weeks { font-size:10pt; }
   .two { display:flex; gap:8mm; align-items:flex-start; }
   .two > table:first-child { flex:1.4; } .two > table:last-child { flex:1; }
 </style>
 </head>
 <body>
-<div class="bar-top"></div><div class="bar-bottom"></div>
-<table class="frame"><thead><tr><td><div class="frame-head"></div></td></tr></thead>
-<tfoot><tr><td><div class="frame-foot"></div></td></tr></tfoot>
-<tbody><tr><td><div class="doc">
 
 <div class="title">
-  <img src="buu-emblem.png" onerror="this.onerror=null;this.src='../logos/buu-emblem.png'" alt="ตรามหาวิทยาลัยบูรพา">
-  <div>
-    <h1>เอกสารแผนการสอน</h1>
-    <div class="sub">99999901 วงจรไฟฟ้า 1 (Electric Circuits I)</div>
-    <div class="unit">ภาควิชาวิศวกรรมตัวอย่าง คณะวิศวกรรมศาสตร์ มหาวิทยาลัยบูรพา</div>
-  </div>
+  <h1>เอกสารแผนการสอน</h1>
+  <div>99999901 วงจรไฟฟ้า 1 (Electric Circuits I)</div>
+  <div>ภาควิชาวิศวกรรมตัวอย่าง คณะวิศวกรรมศาสตร์ มหาวิทยาลัยบูรพา</div>
 </div>
 
 <h2>ข้อมูลรายวิชา</h2>
@@ -103,6 +84,5 @@
 <ul>
   <li>สมมติ ใจดี. (2567). วงจรไฟฟ้า 1 (พิมพ์ครั้งที่ 2). สำนักพิมพ์ตัวอย่าง.</li>
 </ul>
-</div></td></tr></tbody></table>
 </body>
 </html>
