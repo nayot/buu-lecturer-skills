@@ -20,6 +20,12 @@ Public repo of an Agent Skill for BUU lecturers. Owner: Nayot. Created 14.12.202
 
 ## Handover
 
+- 15.12.2026: 1.2.1 on branch `desk/2026-12-15-plain-pdf` (OpenBot Code Desk). Nayot: "The pdf creator skill doesn't
+  seem to work. Roll back to the plain theme without colour nor logos." (What failed was not said.) Removed the BUU Bar
+  theme (`buu-bar-theme.tex`) and `assets/logos/`; the templates moved to `assets/templates/` and are plain: black
+  text, thin black table lines, no images, no colour; the HTML prints with the browser's default settings (no
+  emblem file to keep next to it, no margins None or background graphics). The guide adds "your own document or PDF
+  tool" to route 1. The copy-ready text blocks of 1.2.0 stay. Not tested in Gemini.
 - 14.12.2026: 1.2.0 on branch `desk/2026-12-14-branding` (OpenBot Code Desk), at Nayot's request: (1) every value to
   paste goes in its own ```` ```text ```` block, short values too (rule in SKILL.md "Copy-ready text blocks"; the
   tqf3–6 guides, the two TQF Gem files and all examples follow it; picks such as หลัก/รอง stay a plain line);

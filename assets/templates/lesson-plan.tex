@@ -1,20 +1,42 @@
-% เอกสารแผนการสอน in the BUU Bar theme (grey and gold, BUU emblem). XeLaTeX, compile twice.
+% เอกสารแผนการสอน, plain layout: black text on white, no colour, no logos. XeLaTeX, compile twice.
 % Everything below is a MADE-UP example (the course in references/tqf3/example-course.md).
 % Replace the values; keep the layout. Do not add student data.
+% Needs the Sarabun font (or change \setmainfont to TH Sarabun New).
 \documentclass[11pt]{article}
-\input{buu-bar-theme.tex}
-\buusetup{แผนการสอน 99999901 วงจรไฟฟ้า 1 ภาคเรียนที่ 2/2569}
+\usepackage[a4paper,margin=20mm,footskip=10mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Sarabun}[Script=Thai]
+\XeTeXlinebreaklocale "th"
+\XeTeXlinebreakskip = 0pt plus 1pt
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\small หน้า \thepage\ จาก \pageref{LastPage}}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\parindent}{0pt}
+\setlist{nosep,leftmargin=6mm}
+
+% title: centred, bold
+\newcommand{\doctitle}[3]{%
+  \begin{center}{\LARGE\bfseries #1}\par\vspace{1mm}{\large #2}\par #3\end{center}\vspace{2mm}}
+% section heading: bold
+\newcommand{\docsection}[1]{\par\vspace{5mm}\noindent{\large\bfseries #1}\par\vspace{2mm}}
 
 % one week: number, topic, hours, activities and media, CLOs
 \newcommand{\week}[5]{#1 & #2 & #3 & #4 & #5 \\ \hline}
 
 \begin{document}
 
-\buutitle{เอกสารแผนการสอน}
+\doctitle{เอกสารแผนการสอน}
   {99999901 วงจรไฟฟ้า 1 (Electric Circuits I)}
   {ภาควิชาวิศวกรรมตัวอย่าง คณะวิศวกรรมศาสตร์ มหาวิทยาลัยบูรพา}
 
-\buusection{ข้อมูลรายวิชา}
+\docsection{ข้อมูลรายวิชา}
 \begin{tabular}{>{\bfseries}p{40mm} >{\raggedright\arraybackslash}p{\dimexpr\linewidth-40mm-4\tabcolsep-2pt\relax}}
 \hline
 รหัสและชื่อรายวิชา & 99999901 วงจรไฟฟ้า 1 (Electric Circuits I) \\ \hline
@@ -25,7 +47,7 @@
 สถานที่เรียน & คณะวิศวกรรมศาสตร์ มหาวิทยาลัยบูรพา \\ \hline
 \end{tabular}
 
-\buusection{ผลลัพธ์การเรียนรู้ของรายวิชา (CLO)}
+\docsection{ผลลัพธ์การเรียนรู้ของรายวิชา (CLO)}
 \begin{enumerate}[label=CLO \arabic*,align=left,leftmargin=17mm,labelwidth=13mm,labelsep=4mm]
 \item อธิบายกฎของโอห์ม กฎของเคอร์ชอฟฟ์ และคุณสมบัติขององค์ประกอบวงจรไฟฟ้าพื้นฐานได้ถูกต้อง
 \item วิเคราะห์วงจรไฟฟ้ากระแสตรงด้วยวิธีโนด วิธีเมช และทฤษฎีของเทวินินและนอร์ตันได้
@@ -34,14 +56,14 @@
 \item ทำงานกลุ่มแก้โจทย์วงจรไฟฟ้าร่วมกับผู้อื่นและนำเสนอผลงานได้
 \end{enumerate}
 
-\buusection{แผนการสอนรายสัปดาห์}
+\docsection{แผนการสอนรายสัปดาห์}
 \small
 \begin{longtable}{>{\centering\arraybackslash}p{11mm} >{\raggedright\arraybackslash}p{60mm} >{\centering\arraybackslash}p{11mm} >{\raggedright\arraybackslash}p{53mm} >{\centering\arraybackslash}p{13mm}}
 \hline
-\buuhead \textbf{สัปดาห์} & \textbf{หัวข้อ/รายละเอียด} & \textbf{ชั่วโมง} & \textbf{กิจกรรมการเรียนการสอน/สื่อ} & \textbf{CLO} \\ \hline
+\textbf{สัปดาห์} & \textbf{หัวข้อ/รายละเอียด} & \textbf{ชั่วโมง} & \textbf{กิจกรรมการเรียนการสอน/สื่อ} & \textbf{CLO} \\ \hline
 \endfirsthead
 \hline
-\buuhead \textbf{สัปดาห์} & \textbf{หัวข้อ/รายละเอียด} & \textbf{ชั่วโมง} & \textbf{กิจกรรมการเรียนการสอน/สื่อ} & \textbf{CLO} \\ \hline
+\textbf{สัปดาห์} & \textbf{หัวข้อ/รายละเอียด} & \textbf{ชั่วโมง} & \textbf{กิจกรรมการเรียนการสอน/สื่อ} & \textbf{CLO} \\ \hline
 \endhead
 \week{1}{บทนำ ปริมาณทางไฟฟ้าและหน่วย แรงดัน กระแส กำลังและพลังงาน}{3}{บรรยาย, ชี้แจงแผนการสอนและเกณฑ์การวัดผล, คำถามในชั้นเรียน}{1}
 \week{2}{องค์ประกอบวงจร ตัวต้านทาน และกฎของโอห์ม}{3}{บรรยาย, ตัวอย่างการคำนวณ, แบบฝึกหัดในชั้นเรียน}{1}
@@ -60,27 +82,27 @@
 \week{15}{การปรับปรุงตัวประกอบกำลัง}{3}{บรรยาย, งานกลุ่มกรณีศึกษาการปรับปรุงตัวประกอบกำลัง}{3, 5}
 \week{16}{นำเสนองานกลุ่มและทบทวนเนื้อหา}{3}{นิสิตนำเสนองานกลุ่ม, อภิปรายและสรุป}{3, 4, 5}
 \week{17}{สอบปลายภาค (เนื้อหาสัปดาห์ที่ 9–16)}{0}{สอบข้อเขียน}{1, 3}
-\buuhead & \textbf{รวม} & \textbf{45} & & \\ \hline
+& \textbf{รวม} & \textbf{45} & & \\ \hline
 \end{longtable}
 \normalsize
 
-\buusection{การวัดและประเมินผล}
+\docsection{การวัดและประเมินผล}
 \begin{minipage}[t]{0.56\linewidth}\vspace{0pt}
 \begin{tabular}[t]{>{\raggedright\arraybackslash}p{58mm} >{\centering\arraybackslash}p{22mm}}
 \hline
-\buuhead \textbf{องค์ประกอบคะแนน} & \textbf{สัดส่วน (\%)} \\ \hline
+\textbf{องค์ประกอบคะแนน} & \textbf{สัดส่วน (\%)} \\ \hline
 งานที่มอบหมาย & 15 \\ \hline
 งานกลุ่มและการนำเสนอ & 10 \\ \hline
 การเข้าเรียนและความรับผิดชอบ & 5 \\ \hline
 สอบกลางภาค (สัปดาห์ที่ 8) & 30 \\ \hline
 สอบปลายภาค (สัปดาห์ที่ 17) & 40 \\ \hline
-\buuhead \textbf{รวม} & \textbf{100} \\ \hline
+\textbf{รวม} & \textbf{100} \\ \hline
 \end{tabular}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.38\linewidth}\vspace{0pt}
 \begin{tabular}[t]{>{\centering\arraybackslash}p{18mm} >{\centering\arraybackslash}p{30mm}}
 \hline
-\buuhead \textbf{ระดับขั้น} & \textbf{ช่วงคะแนน} \\ \hline
+\textbf{ระดับขั้น} & \textbf{ช่วงคะแนน} \\ \hline
 A & 80 ขึ้นไป \\ \hline
 B+ & 75–79 \\ \hline
 B & 70–74 \\ \hline
@@ -92,7 +114,7 @@ F & ต่ำกว่า 50 \\ \hline
 \end{tabular}
 \end{minipage}
 
-\buusection{ตำราและเอกสาร}
+\docsection{ตำราและเอกสาร}
 \begin{itemize}
 \item สมมติ ใจดี. (2567). วงจรไฟฟ้า 1 (พิมพ์ครั้งที่ 2). สำนักพิมพ์ตัวอย่าง.
 \item Example, A. B., \& Sample, C. D. (2023). Fundamentals of electric circuits (5th ed.). Example Press.

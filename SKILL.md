@@ -1,9 +1,9 @@
 ---
 name: buu-lecturer-skills-main
-description: Helps Burapha University (BUU) lecturers with term jobs, as copy-ready text blocks and files. (1) Draft ready-to-paste TQF forms for tqf.buu.ac.th, tab by tab, with checks - มคอ.3 course spec, มคอ.5 course report, มคอ.4 field-experience spec, มคอ.6 field-experience report. (2) Build a term teaching calendar (.ics or CSV) from the reg.buu.ac.th calendar and the timetable, skipping holidays and midterms, with exam and grade deadlines. (3) Turn the student list from reg into a Google Sheets roster. (4) Make PDF documents such as a lesson plan in the BUU grey-gold theme with the BUU emblem. Use for "ทำ มคอ.3", "ทำ มคอ.5", "มคอ.4", "มคอ.6", "เขียน CLO", "ทำปฏิทินสอน", "ทำชีตรายชื่อนิสิต", "ทำเอกสารแผนการสอน", "TQF 3", "TQF 5", "term calendar", "class roster". Never submits, sends, shares or creates anything without the lecturer's confirmation.
+description: Helps Burapha University (BUU) lecturers with term jobs, as copy-ready text blocks and files. (1) Draft ready-to-paste TQF forms for tqf.buu.ac.th, tab by tab, with checks - มคอ.3 course spec, มคอ.5 course report, มคอ.4 field-experience spec, มคอ.6 field-experience report. (2) Build a term teaching calendar (.ics or CSV) from the reg.buu.ac.th calendar and the timetable, skipping holidays and midterms, with exam and grade deadlines. (3) Turn the student list from reg into a Google Sheets roster. (4) Make plain PDF documents such as a lesson plan. Use for "ทำ มคอ.3", "ทำ มคอ.5", "มคอ.4", "มคอ.6", "เขียน CLO", "ทำปฏิทินสอน", "ทำชีตรายชื่อนิสิต", "ทำเอกสารแผนการสอน", "TQF 3", "TQF 5", "term calendar", "class roster". Never submits, sends, shares or creates anything without the lecturer's confirmation.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # BUU Lecturer Skills: มคอ.3–6, term calendar, roster and PDF documents
@@ -20,7 +20,7 @@ in hand.
 | Draft a มคอ.6 (field-experience report) | "ทำ มคอ.6", "รายงานผลการฝึกงาน", "TQF 6" | `references/tqf6/guide.md` | `references/tqf6/tqf6-form-map.md`, `input-template.md`, `example.md` |
 | Term calendar | "ทำปฏิทินสอน", "ลงตารางสอนใน Google Calendar", "วันส่งข้อสอบ", "วันส่งเกรด" | `references/term-calendar/guide.md` | `references/term-calendar/reg-calendar.md`, `input-template.md`, `example.md` |
 | Student roster | "ทำชีตรายชื่อนิสิต", "สร้างชีตรายชื่อ", "ใบเช็คชื่อ", "ตารางคะแนนนิสิต" | `references/roster/guide.md` | `references/roster/sheet-layout.md`, `example.md` |
-| PDF document (เอกสารแผนการสอน, course outline, handout) | "ทำเอกสารแผนการสอน", "ทำแผนการสอนเป็น PDF", "ทำเอกสาร PDF" | `references/documents/guide.md` | `assets/pdf-theme/` (theme and template), `assets/logos/` |
+| PDF document (เอกสารแผนการสอน, course outline, handout) | "ทำเอกสารแผนการสอน", "ทำแผนการสอนเป็น PDF", "ทำเอกสาร PDF" | `references/documents/guide.md` | `assets/templates/` (plain templates) |
 
 If the request fits none or more than one, ask one short question that names
 the tasks. A lecturer may do several tasks in one chat: finish one,
@@ -65,7 +65,5 @@ Everything the lecturer will paste goes in a fenced code block marked `text`
 `assets/gemini-agent/` holds paste-in instructions for มคอ.3, มคอ.5, the term
 calendar and the roster, for Gemini accounts without the Skills menu (see
 `gemini-setup.th.md`). They are not needed when this skill is uploaded.
-`assets/logos/` holds the BUU emblem and the BUU ENG and BUU BBS modern logos
-(Burapha University trademarks, not under the MIT licence; see its
-`README.md`). `README.md`, `CLAUDE.md` and `LICENSE` are for the GitHub page
+`README.md`, `CLAUDE.md` and `LICENSE` are for the GitHub page
 and its maintainers; ignore them.
