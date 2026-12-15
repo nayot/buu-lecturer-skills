@@ -15,7 +15,7 @@ colour, no logos, no images. Templates, made-up values:
 |---|---|
 | Title, page 1 | Centred: the document name in bold, the course line, the department and faculty |
 | Headings | Bold, a little larger than the text |
-| Tables | Thin black lines around every cell; header row bold |
+| Tables | Thin black lines; header row bold |
 | Text | Black, Sarabun or TH Sarabun New, A4, 20 mm margins, Arabic numerals |
 
 Do not add colour, logos, emblems or pictures, even if a template elsewhere has them.
@@ -48,6 +48,7 @@ Choose the first route that works where you run:
 
 For routes 2 and 3 tell the lecturer: copy the code into a text file named
 `lesson-plan.html` (or save the file), open it in Chrome or Edge, press
-Print, choose Save as PDF, paper A4.
+Print, choose Save as PDF, paper A4, and untick Headers and footers
+(otherwise the date and the file name print at the page edges).
 
 Say exactly what you produced. Never say a PDF was made unless you made the file.
